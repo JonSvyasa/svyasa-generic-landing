@@ -1,0 +1,42 @@
+<!-- @dsCard height=288 -->
+<style>
+  html, body { margin: 0; }
+  .cover { position: relative; width: 960px; height: 288px; background: var(--surface-soft); overflow: hidden; font-family: var(--font-main); }
+  .cover svg { position: absolute; left: 0; top: 0; }
+  .indigo { fill: var(--color-two); }
+  .orange { fill: var(--color-one); }
+  .ink { fill: var(--color-black); }
+  .white { fill: var(--color-white); }
+  .band { rx: var(--radius-band); }
+  .pill { fill: none; stroke: var(--color-white); stroke-width: 2; }
+  .pill-fill { fill: var(--color-one); }
+  .name { position: absolute; left: 48px; top: 156px; margin: 0; font-size: 64px; line-height: .95; font-weight: 400; color: var(--color-black); letter-spacing: -0.5px; white-space: nowrap; }
+  .tag { position: absolute; left: 48px; top: 232px; margin: 0; max-width: 440px; font-size: 14px; line-height: 22px; color: var(--color-two); }
+</style>
+<div class="cover">
+  <!--
+    blocks: color-two 420×100, color-one 200×100, color-black 120×100 (bleeds right), color-white 140×100 — heights = section-pad-y; corners radius-band (20px)
+    arrangement: top-band skeleton (name too wide for the 440px zone) — one strip of unequal rounded bands, as the site stacks its rounded section bands
+    pattern: pills — the brand's one constant shape is the 100px-radius pill button with a 2px border ("soft, friendly, large radii")
+    scales: section-pad-y 100, band-pad-sm 50, radius-band 20, radius-pill (half the 24px short side), border-button 2px
+  -->
+  <svg width="960" height="140" viewBox="0 0 960 140" aria-hidden="true">
+    <rect class="indigo band" x="-20" y="20" width="440" height="100"/>
+    <rect class="orange band" x="440" y="20" width="200" height="100"/>
+    <rect class="white band" x="660" y="20" width="140" height="100"/>
+    <rect class="ink band" x="820" y="20" width="160" height="100"/>
+    <!-- pill buttons on the indigo band: 2 rows -->
+    <rect class="pill" x="48" y="38" width="96" height="24" rx="12"/>
+    <rect class="pill-fill" x="160" y="38" width="96" height="24" rx="12"/>
+    <rect class="pill" x="272" y="38" width="96" height="24" rx="12"/>
+    <rect class="pill" x="104" y="78" width="96" height="24" rx="12"/>
+    <rect class="pill" x="216" y="78" width="96" height="24" rx="12"/>
+    <rect class="pill" x="328" y="78" width="72" height="24" rx="12"/>
+    <!-- cut-out pills on orange and ink -->
+    <rect class="white" x="470" y="58" width="140" height="24" rx="12"/>
+    <rect class="pill" x="700" y="58" width="60" height="24" rx="12" style="stroke: var(--color-one)"/>
+    <rect class="pill-fill" x="850" y="58" width="80" height="24" rx="12"/>
+  </svg>
+  <h1 class="name">S-VYASA Design System</h1>
+  <p class="tag">Inspiring minds, shaping futures, and building leaders.</p>
+</div>

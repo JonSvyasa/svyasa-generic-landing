@@ -1,0 +1,17 @@
+<!-- @dsCard group="Actions" height=170 subtitle="Hero ribbons (top) and fixed red Apply / Fee ribbon (bottom)" -->
+<div id="root"></div>
+<script>
+(function () {
+  var h = React.createElement;
+  var DS = window.SVYASADesignSystem_80490c;
+  var R = DS.RibbonButton;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h('div', {style: {display: 'flex', justifyContent: 'space-between', alignItems: 'stretch', height: 140, padding: '0 24px', background: 'var(--color-three)'}},
+      h('div', {style: {display: 'flex', gap: 10, alignItems: 'flex-start'}},
+        h(R, {variant: 'two'}, 'ADMISSIONS'),
+        h(R, {variant: 'one'}, 'APPLY NOW')),
+      h('div', {style: {display: 'flex', gap: 10, alignItems: 'flex-end'}},
+        h(R, {variant: 'alert', edge: 'bottom'}, 'APPLY NOW'),
+        h(R, {variant: 'alert', edge: 'bottom'}, 'FEE PAYMENT'))));
+})();
+</script>

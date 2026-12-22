@@ -1,0 +1,47 @@
+/* ==========================================================================
+   S-VYASA Performance Marketing Color Palette — "Heritage Maroon"
+   Extracted from the 10-swatch Heritage Maroon reference for Performance Marketing
+   ========================================================================== */
+:root {
+  /* Heritage Maroon Swatch Scale (verbatim from reference) */
+  --pm-maroon-950: #470000; /* Swatch 1  — Hero, primary headings, footer ground */
+  --pm-maroon-900: #410809; /* Swatch 10 — Dark band ground */
+  --pm-maroon-850: #4d0a0b; /* Swatch 9  — Deep gradient stop */
+  --pm-maroon-800: #590c0d; /* Swatch 8  — Secondary surfaces & hover */
+  --pm-maroon-750: #650e0f; /* Swatch 7  — Brand headings, badges, gradient mid */
+  --pm-maroon-700: #7f2628; /* Swatch 2  — Primary CTA buttons & key accents */
+  --pm-maroon-600: #8d3c3e; /* Swatch 3  — Hover / active borders */
+  --pm-maroon-500: #9b5254; /* Swatch 4  — Secondary accents */
+  --pm-maroon-400: #a9686a; /* Swatch 5  — Muted accents on dark/light */
+  --pm-maroon-300: #b88889; /* Swatch 6  — Soft borders, dividers, dark-bg highlights */
+
+  /* Derived Soft Surfaces & Neutrals (high-contrast balanced) */
+  --pm-surface-soft: #faf3f3;
+  --pm-surface-soft-border: rgba(127, 38, 40, 0.2);
+  --pm-ink-muted: #4a3a3b; /* 9.6:1 on #faf3f3, 10.6:1 on #ffffff */
+  --pm-ink-on-dark-muted: #f2e2e2; /* 13.1:1 on #410809, 12.9:1 on #470000 */
+  --pm-highlight-on-dark: #f7d9d9; /* 12.2:1 on #470000 */
+  --pm-cta-orange: #f39625; /* S-VYASA Design System CTA Orange (7.26:1 with #470000 text) */
+  --pm-cta-shadow: 0 8px 24px rgba(243, 150, 37, 0.35);
+  --pm-shadow-maroon: 0 20px 50px rgba(71, 0, 0, 0.14);
+  --pm-gradient-hero: linear-gradient(120deg, rgba(71, 0, 0, 0.96) 0%, rgba(77, 10, 11, 0.92) 55%, rgba(101, 14, 15, 0.86) 100%);
+  --pm-gradient-band: linear-gradient(90deg, #470000 0%, #650e0f 55%, #7f2628 100%);
+
+  /* Override S-VYASA Design System semantic color tokens for Performance Marketing */
+  --color-one: var(--pm-maroon-700);
+  --color-two: var(--pm-maroon-950);
+  --color-three: var(--pm-surface-soft);
+  --color-pureGrey: var(--pm-ink-muted);
+  --surface-soft: var(--pm-surface-soft);
+  --surface-dark: var(--pm-maroon-900);
+  --surface-footer: var(--pm-maroon-950);
+  --text-accent: var(--pm-highlight-on-dark);
+  --link-hover: var(--pm-maroon-700);
+  --gradient-brand: var(--pm-gradient-band);
+  --shadow-soft-orange: var(--pm-shadow-maroon);
+}
+
+::selection {
+  background: var(--pm-maroon-700);
+  color: var(--color-white);
+}

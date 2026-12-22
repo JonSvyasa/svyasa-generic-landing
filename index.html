@@ -1,0 +1,1635 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Life, with an Industry-Side View · S-VYASA, Bengaluru</title>
+  <meta name="description"
+    content="Study at a NAAC A+ university inside Bengaluru&rsquo;s Sattva Global City tech park. 32+ programme pathways, 50+ years of legacy and UGC recognition at S-VYASA Deemed to be University.">
+  <link rel="icon" type="image/svg+xml" href="images/brand/Logo Maroon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preload" as="image" href="images/web/banner/hero-1024.webp"
+    imagesrcset="images/web/banner/hero-800.webp 800w, images/web/banner/hero-1024.webp 1024w" imagesizes="100vw"
+    fetchpriority="high" type="image/webp">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,900;1,400&display=swap">
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" as="style"
+    crossorigin onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  </noscript>
+  <link rel="stylesheet" href="Design System/S-VYASA/tokens.css">
+  <link rel="stylesheet" href="Design System/S-VYASA/components/bundle.css">
+  <link rel="stylesheet" href="performance-palette.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a href="#top" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- =====================================================================
+       1. Header
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="S-VYASA Deemed to be University Home">
+        <img src="images/brand/Logo Maroon.svg" alt="S-VYASA Deemed to be University" width="168" height="48">
+      </a>
+
+      <div class="header-actions">
+        <a href="https://wa.me/918067178000" target="_blank" rel="noopener noreferrer" class="pill pill-whatsapp">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          <span>WhatsApp Connect</span>
+        </a>
+        <a href="tel:+918067178000" class="pill pill-orange">
+          Call Admission <i class="fa-solid fa-phone" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =====================================================================
+         2. Hero Banner + Spacious Counselling Form
+         ===================================================================== -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <img src="images/web/banner/hero-1024.webp"
+        srcset="images/web/banner/hero-800.webp 800w, images/web/banner/hero-1024.webp 1024w" sizes="100vw"
+        alt="Learn at a Leading University in Bangalore — S-VYASA Deemed to be University" class="hero-bg-img"
+        fetchpriority="high" decoding="sync" width="1024" height="407">
+
+      <div class="container hero-grid">
+        <div>
+          <div class="visually-hidden">
+            <h1 id="hero-title" class="hero-headline" tabindex="-1">
+              Campus life, with an <span>industry&ndash;side view.</span>
+            </h1>
+
+            <p class="hero-subheadline">
+              Study at a NAAC A+ university inside Bengaluru&rsquo;s Sattva Global City tech park.
+            </p>
+
+            <dl class="hero-stats">
+              <div class="hero-stat">
+                <dt>UGC Recognised</dt>
+                <dd>Committed to quality education</dd>
+              </div>
+              <div class="hero-stat">
+                <dt>50+ Years</dt>
+                <dd>A Legacy of Learning and Innovation</dd>
+              </div>
+              <div class="hero-stat">
+                <dt>32+ Programme Pathways</dt>
+                <dd>Diverse pathways across multiple disciplines.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <!-- Spacious Hero Counselling / Registration Card -->
+        <aside id="hero-lead-card" class="hero-portal-card" aria-labelledby="hero-form-title">
+          <div class="hero-card-ribbon">
+            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            <span>Limited Seats Available in Every Programme</span>
+          </div>
+
+          <div class="hero-card-body">
+            <!-- Step 1: Verify Mobile (Register / Login) -->
+            <div id="hero-step-1">
+              <h2 id="hero-form-title" class="hero-card-heading">Apply Now</h2>
+
+              <form id="hero-step1-form" class="hero-card-form" novalidate>
+                <div id="hero-register-fields" class="hero-register-fields">
+                  <div class="form-field">
+                    <input id="hero-full-name" name="fullName" type="text" class="field hero-input"
+                      value="Aarav Kumar Sharma" placeholder="Enter Your Full Name *" aria-label="Full Name"
+                      autocomplete="name" enterkeyhint="next">
+                  </div>
+
+                  <div class="form-field">
+                    <input id="hero-email" name="email" type="email" inputmode="email" class="field hero-input"
+                      value="test.applicant@example.com" placeholder="Enter Email Address *" aria-label="Email Address"
+                      autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false"
+                      enterkeyhint="next">
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <div class="portal-phone-group hero-phone-group">
+                    <select id="hero-country-code" name="countryCode" class="portal-country-select hero-country-select"
+                      aria-label="Country code" autocomplete="tel-country-code">
+                      <option value="+91" selected>+91</option>
+                      <option value="+1">+1</option>
+                      <option value="+44">+44</option>
+                      <option value="+971">+971</option>
+                      <option value="+65">+65</option>
+                    </select>
+                    <input id="hero-mobile-number" name="mobile" type="tel" inputmode="numeric" maxlength="10"
+                      class="portal-phone-input hero-phone-input" value="9876543210" placeholder="Enter Mobile Number *"
+                      aria-label="Mobile Number" autocomplete="tel-national" enterkeyhint="next">
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <div class="hero-otp-group">
+                    <input id="hero-otp-input" name="otp" type="text" inputmode="numeric" maxlength="6"
+                      class="hero-otp-input" value="123456" placeholder="Enter OTP" aria-label="Enter OTP"
+                      autocomplete="one-time-code" autocorrect="off" autocapitalize="none" spellcheck="false"
+                      enterkeyhint="done">
+                    <button type="button" id="hero-send-otp-btn" class="hero-send-otp-btn">Send OTP</button>
+                  </div>
+                  <p id="hero-otp-feedback" class="hero-otp-feedback" role="status" aria-live="polite" hidden></p>
+                </div>
+
+                <div id="hero-state-city-row" class="hero-state-city-row">
+                  <div class="form-field">
+                    <select id="hero-state" name="state" class="field hero-input" aria-label="Select State"
+                      autocomplete="address-level1">
+                      <option value="">Select State *</option>
+                      <option value="Karnataka" selected>Karnataka</option>
+                      <option value="Andhra Pradesh">Andhra Pradesh</option>
+                      <option value="Tamil Nadu">Tamil Nadu</option>
+                      <option value="Telangana">Telangana</option>
+                      <option value="Kerala">Kerala</option>
+                      <option value="Maharashtra">Maharashtra</option>
+                      <option value="Delhi NCR">Delhi NCR</option>
+                      <option value="Gujarat">Gujarat</option>
+                      <option value="Rajasthan">Rajasthan</option>
+                      <option value="Uttar Pradesh">Uttar Pradesh</option>
+                      <option value="West Bengal">West Bengal</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <select id="hero-city" name="city" class="field hero-input" aria-label="Select City"
+                      autocomplete="address-level2">
+                      <option value="">Select City *</option>
+                      <option value="Bengaluru" selected>Bengaluru</option>
+                    </select>
+                  </div>
+                </div>
+
+                <label id="hero-consent-row" class="portal-consent hero-consent">
+                  <input id="hero-consent" type="checkbox" checked>
+                  <span>I agree to receive updates and communications from <strong>S-VYASA (Deemed-to-be
+                      University)</strong>.</span>
+                </label>
+
+                <button type="submit" id="hero-register-btn" class="pill pill-orange hero-submit-btn">
+                  Register
+                </button>
+
+                <button type="button" id="hero-skip-otp-btn" class="portal-skip-btn hero-skip-btn">
+                  Quick Test: Skip OTP &amp; Continue <i class="fa-solid fa-forward-step" aria-hidden="true"></i>
+                </button>
+
+                <p class="hero-account-switch">
+                  <span id="hero-account-prompt">Already have an account?</span>
+                  <button type="button" id="hero-auth-toggle" class="hero-login-link">Log in</button>
+                </p>
+
+                <p class="portal-confidential">Your details are kept strictly confidential.</p>
+              </form>
+            </div>
+
+            <!-- Step 2: Role & Status -->
+            <div id="hero-step-2" hidden>
+              <div class="hero-step2-top">
+                <p class="portal-verified-badge hero-verified-pill" role="status">
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  <span>Verified (<span id="hero-verified-phone">+919876543210</span>)</span>
+                </p>
+                <button type="button" id="hero-back-step1" class="portal-link-btn">Edit details</button>
+              </div>
+
+              <h2 class="hero-card-heading hero-card-heading--sm">Complete your profile</h2>
+
+              <form id="hero-step2-form" class="hero-card-form" novalidate>
+                <fieldset class="portal-fieldset">
+                  <legend class="form-label">Are you a student or a parent/guardian? <span aria-hidden="true">*</span>
+                  </legend>
+                  <div class="portal-role-grid">
+                    <label class="portal-role-card">
+                      <input type="radio" name="heroApplicantRole" value="Student" checked>
+                      <span>Student</span>
+                    </label>
+                    <label class="portal-role-card">
+                      <input type="radio" name="heroApplicantRole" value="Parent / Guardian">
+                      <span>Parent / Guardian</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <div class="form-field">
+                  <label for="hero-academic-status" class="form-label">What is your current academic status? <span
+                      aria-hidden="true">*</span></label>
+                  <select id="hero-academic-status" name="academicStatus" class="field hero-input">
+                    <option value="Class 12" selected>Class 12</option>
+                    <option value="Class 12 Passed / Drop Year">Class 12 Passed / Drop Year</option>
+                    <option value="Diploma">Diploma</option>
+                    <option value="Graduate">Graduate</option>
+                    <option value="Working Professional">Working Professional</option>
+                  </select>
+                </div>
+
+                <div class="hero-state-city-row">
+                  <div class="form-field">
+                    <label for="hero-programme-level" class="form-label">Programme Level <span
+                        aria-hidden="true">*</span></label>
+                    <select id="hero-programme-level" name="programmeLevel" class="field hero-input">
+                      <option value="ug" selected>Undergraduate (UG)</option>
+                      <option value="pg">Postgraduate (PG)</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label for="hero-degree" class="form-label">Degree <span aria-hidden="true">*</span></label>
+                    <select id="hero-degree" name="degree" class="field hero-input"></select>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="hero-preferred-programme" class="form-label">Choose Programme (Global City Campus) <span
+                      aria-hidden="true">*</span></label>
+                  <select id="hero-preferred-programme" name="programme" class="field hero-input"></select>
+                </div>
+
+                <button type="submit" class="pill pill-orange hero-submit-btn">
+                  Apply Now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         2b. Key Highlights Band
+         ===================================================================== -->
+    <section id="highlights" class="highlights-band" aria-label="Key Highlights">
+      <div class="container">
+        <div class="highlights-shell">
+          <div class="highlights-grid">
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <h2>NAAC A+</h2>
+              <p>Accredited Deemed-to-be University with UGC recognition.</p>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <i class="fa-solid fa-city"></i>
+              </div>
+              <h2>Inside a Tech Park</h2>
+              <p>Study at Sattva Global City, Mysore Road, Bengaluru.</p>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <i class="fa-solid fa-arrow-trend-up"></i>
+              </div>
+              <h2>&#8377;15 LPA</h2>
+              <p>Highest salary package with 100+ hiring partners.</p>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <h2>Merit Scholarships</h2>
+              <p>Up to 50% tuition fee waivers for eligible applicants.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. Programmes Offered (Interactive Level + Degree + Interest Explorer)
+         ===================================================================== -->
+    <section id="programmes" class="section-block" aria-labelledby="programmes-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow-label">Education Meets Industry</p>
+          <h2 id="programmes-heading" class="section-title">Find Your Programme. Shape Your Future.</h2>
+          <p class="section-subtitle">Discover diverse academic pathways and exciting opportunities at S-VYASA,
+            <strong>listed amongst the top universities in Bangalore</strong>.
+          </p>
+        </div>
+
+        <div class="prog-explorer" id="prog-explorer">
+          <!-- Top Level Filter Tabs -->
+          <div class="level-tablist" role="tablist" aria-label="Programme Levels">
+            <button type="button" class="level-tab" role="tab" id="level-ug" data-level="ug" aria-selected="true"
+              tabindex="0">Undergraduate</button>
+            <button type="button" class="level-tab" role="tab" id="level-pg" data-level="pg" aria-selected="false"
+              tabindex="-1">Postgraduate</button>
+          </div>
+
+          <!-- 2-Column Explorer Grid -->
+          <div class="explorer-grid">
+            <aside class="degree-sidebar" aria-label="Explore Programmes">
+              <p class="degree-sidebar-label">Explore Programmes</p>
+              <div class="degree-list" id="degree-list" role="listbox" aria-label="Select a degree"></div>
+            </aside>
+
+            <div class="explorer-detail" id="explorer-detail" aria-live="polite">
+              <div class="explorer-banner">
+                <p class="explorer-school" id="explorer-school">SCHOOL OF ENGINEERING AND TECHNOLOGY</p>
+                <h3 class="explorer-degree-title" id="explorer-degree-title">Bachelor of Technology</h3>
+                <p class="explorer-tagline" id="explorer-tagline">Build your future in engineering and emerging
+                  technologies.</p>
+                <p class="explorer-meta" id="explorer-meta">Undergraduate &bull; 9 Programme Options</p>
+              </div>
+
+              <div class="explorer-body">
+                <div class="spotlight-grid">
+                  <div class="spotlight-list-col">
+                    <h4 class="explorer-interest-heading">Available Programmes</h4>
+                    <div class="spotlight-list" id="interest-grid" role="listbox" aria-label="Available Programmes">
+                    </div>
+                    <div class="spotlight-mobile-cta">
+                      <a href="https://wa.me/918067178000?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20B.Tech.%20Computer%20Science%20and%20Engineering%20at%20S-VYASA."
+                        target="_blank" rel="noopener noreferrer"
+                        class="pill pill-orange prog-apply-btn spotlight-mobile-apply" id="explorer-mobile-apply-btn"
+                        data-select-programme="B.Tech. Computer Science and Engineering">
+                        Apply Now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="spotlight-preview" id="spotlight-preview">
+                    <div class="spotlight-media">
+                      <img id="spotlight-img" src="images/web/programmes/cse.webp"
+                        alt="Indian B.Tech. students coding together on laptops in the campus computer lab" width="1280"
+                        height="800" loading="lazy" decoding="async">
+                    </div>
+                    <div class="spotlight-info">
+                      <p class="spotlight-degree-eyebrow" id="spotlight-degree-eyebrow">BACHELOR OF TECHNOLOGY</p>
+                      <h5 class="spotlight-prog-title" id="spotlight-prog-title">B.Tech. Computer Science and
+                        Engineering</h5>
+                      <p class="spotlight-prog-desc" id="spotlight-prog-desc">Discover your academic pathway at S-VYASA.
+                      </p>
+                      <a href="https://wa.me/918067178000?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20B.Tech.%20Computer%20Science%20and%20Engineering%20at%20S-VYASA."
+                        target="_blank" rel="noopener noreferrer" class="pill pill-orange spotlight-apply-btn"
+                        id="explorer-apply-btn" data-select-programme="B.Tech. Computer Science and Engineering">
+                        Apply Now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         3b. Our Hiring & Industry Partners
+         ===================================================================== -->
+    <section id="hiring-partners" class="section-block section-block--partners section-block--deferred"
+      aria-labelledby="partners-heading">
+      <div class="container">
+        <div class="partners-usp-shell">
+          <div class="section-header partners-header">
+            <p class="partners-usp-badge">
+              <i class="fa-solid fa-award" aria-hidden="true"></i>
+              <span>CAREER &amp; PLACEMENT OUTCOMES</span>
+            </p>
+            <h2 id="partners-heading" class="section-title section-title--inverse">
+              Our <span class="partners-title-accent">Hiring &amp; Industry</span> Partners
+            </h2>
+            <p class="section-subtitle section-subtitle--inverse">
+              Leading technology and global enterprises recruiting S-VYASA graduates.
+            </p>
+          </div>
+
+          <div class="partners-marquee">
+            <div class="partners-track">
+              <ul class="partners-group" aria-label="Hiring and industry partners">
+                <li class="partner-logo-card">
+                  <img src="images/partners/Capgemini_201x_logo.svg.webp" alt="Capgemini" width="1280" height="299"
+                    fetchpriority="low" decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/ey-global.webp" alt="EY" width="1280" height="1293" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/Infosys_logo.svg.webp" alt="Infosys" width="3840" height="1536"
+                    fetchpriority="low" decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/Target_logo.svg.webp" alt="Target" width="500" height="665"
+                    fetchpriority="low" decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/HDFC-Life-Logo.png" alt="HDFC Life" width="3800" height="2391"
+                    fetchpriority="low" decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/sasken.png" alt="Sasken" width="588" height="356" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/ABB_logo.svg.webp" alt="ABB" width="1280" height="508" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/primary_logo.webp" alt="Codeyoung" width="359" height="112"
+                    fetchpriority="low" decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/img_11b1956777.webp" alt="Prodesk IT and Engineering Services" width="459"
+                    height="339" fetchpriority="low" decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/Page-1.png" alt="NoBrokerHood" width="512" height="272" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/izeon-logo.png" alt="Izeon" width="926" height="269" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/zopsmart.png" alt="ZopSmart" width="300" height="200" fetchpriority="low"
+                    decoding="async">
+                </li>
+              </ul>
+
+              <ul class="partners-group" aria-hidden="true">
+                <li class="partner-logo-card">
+                  <img src="images/partners/Capgemini_201x_logo.svg.webp" alt="" width="1280" height="299"
+                    fetchpriority="low" decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/ey-global.webp" alt="" width="1280" height="1293" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/Infosys_logo.svg.webp" alt="" width="3840" height="1536" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/Target_logo.svg.webp" alt="" width="500" height="665" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/HDFC-Life-Logo.png" alt="" width="3800" height="2391" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/sasken.png" alt="" width="588" height="356" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/ABB_logo.svg.webp" alt="" width="1280" height="508" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/primary_logo.webp" alt="" width="359" height="112" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/img_11b1956777.webp" alt="" width="459" height="339" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/Page-1.png" alt="" width="512" height="272" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/izeon-logo.png" alt="" width="926" height="269" fetchpriority="low"
+                    decoding="async">
+                </li>
+                <li class="partner-logo-card">
+                  <img src="images/partners/zopsmart.png" alt="" width="300" height="200" fetchpriority="low"
+                    decoding="async">
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         Your Admission Journey – Simple & Transparent
+         ===================================================================== -->
+    <section id="admission-journey" class="section-block section-block--deferred" aria-labelledby="journey-heading">
+      <div class="container">
+        <div class="band-gradient">
+          <div class="section-header">
+            <p class="eyebrow-label">Admissions Process</p>
+            <h2 id="journey-heading" class="section-title">
+              Your Admission Journey &ndash; Simple &amp; Transparent
+            </h2>
+            <p class="section-subtitle">
+              Four simple steps to take you from exploring your ideal UG or PG programme to securing your admission for
+              2027–28.
+            </p>
+          </div>
+
+          <div class="process-interactive" id="admission-process" style="--process-progress: 0%;">
+            <div class="process-progress-track" aria-hidden="true">
+              <div class="process-progress-fill"></div>
+            </div>
+
+            <ol class="process-track">
+              <li class="process-step">
+                <button type="button" class="process-step-btn is-active" data-step-index="0" aria-pressed="true">
+                  <span class="process-node-row">
+                    <span class="process-node">01</span>
+                  </span>
+                  <span class="process-card">
+                    <span class="process-meta"><i class="fa-solid fa-compass" aria-hidden="true"></i> Step 1</span>
+                    <h3>Explore Programmes</h3>
+                    <p>Compare UG &amp; PG specialisations across our schools and speak with an admission counsellor.
+                    </p>
+                  </span>
+                </button>
+              </li>
+
+              <li class="process-step">
+                <button type="button" class="process-step-btn" data-step-index="1" aria-pressed="false">
+                  <span class="process-node-row">
+                    <span class="process-node">02</span>
+                  </span>
+                  <span class="process-card">
+                    <span class="process-meta"><i class="fa-solid fa-file-signature" aria-hidden="true"></i> Step
+                      2</span>
+                    <h3>Apply Online</h3>
+                    <p>Complete your digital application and upload supporting documents seamlessly.</p>
+                  </span>
+                </button>
+              </li>
+
+              <li class="process-step">
+                <button type="button" class="process-step-btn" data-step-index="2" aria-pressed="false">
+                  <span class="process-node-row">
+                    <span class="process-node">03</span>
+                  </span>
+                  <span class="process-card">
+                    <span class="process-meta"><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Step
+                      3</span>
+                    <h3>Entrance Test</h3>
+                    <p>Complete the entrance test, where applicable, as part of the selection process for your chosen
+                      programme.</p>
+                  </span>
+                </button>
+              </li>
+
+              <li class="process-step process-step--final">
+                <button type="button" class="process-step-btn" data-step-index="3" aria-pressed="false">
+                  <span class="process-node-row">
+                    <span class="process-node">04</span>
+                  </span>
+                  <span class="process-card">
+                    <span class="process-meta"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Step 4</span>
+                    <h3>Confirm Your Admission</h3>
+                    <p>Receive your offer letter, complete fee formalities, and join the 2027–28 cohort.</p>
+                  </span>
+                </button>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. Industry Expert Sessions (Carousel)
+         ===================================================================== -->
+    <section id="industry-sessions" class="section-block section-block--deferred" aria-labelledby="sessions-heading">
+      <div class="container">
+        <div class="band-soft">
+          <div class="section-header">
+            <p class="eyebrow-label">INDUSTRY CONNECT</p>
+            <h2 id="sessions-heading" class="section-title">Learn from the Leaders Shaping Industry.</h2>
+            <p class="section-subtitle">Gain insights from industry leaders and discover emerging trends through
+              expert-led interactions at S-VYASA, a distinguished <strong>deemed university in Bangalore</strong>.</p>
+          </div>
+
+          <div class="carousel" aria-roledescription="carousel" aria-label="Industry Expert Sessions">
+            <div class="carousel-controls">
+              <button type="button" class="carousel-btn" data-direction="previous" aria-label="Previous session">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="carousel-btn" data-direction="next" aria-label="Next session">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <div class="carousel-track carousel-track--multi" tabindex="0" role="group"
+              aria-label="Industry Connect session videos">
+              <article class="carousel-card" role="group" aria-roledescription="slide" aria-label="1 of 7"
+                data-marker-name="Go to slide 1: DIY Robotics &amp; Innovation">
+                <button type="button" class="video-thumb-btn"
+                  aria-label="Play DIY Robotics &amp; Innovation video (2 minutes 11 seconds)"
+                  data-video-title="DIY Robotics &amp; Innovation"
+                  data-video-desc="Students and mentors build and demonstrate hands-on DIY robotics prototypes during the S-VYASA Industry Connect session."
+                  data-video-src="images/Videos/Industry Connect/08_DIY ROBOTIC INN V3.mp4"
+                  data-video-poster="images/Videos/Industry Connect/posters/08_DIY ROBOTIC INN V3.jpg">
+                  <img src="images/Videos/Industry Connect/posters/08_DIY ROBOTIC INN V3.jpg"
+                    alt="DIY Robotics &amp; Innovation session" width="1024" height="576" loading="lazy"
+                    decoding="async">
+                  <span class="video-duration" aria-hidden="true">2:11</span>
+                  <span class="play-circle" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+                </button>
+                <div class="carousel-card-body">
+                  <span class="slide-tag">Robotics</span>
+                  <h3>DIY Robotics &amp; Innovation</h3>
+                  <p>Hands-on robotics prototyping and engineering innovation in action.</p>
+                </div>
+              </article>
+
+              <article class="carousel-card" role="group" aria-roledescription="slide" aria-label="2 of 7"
+                data-marker-name="Go to slide 2: Blockchain Technology Session">
+                <button type="button" class="video-thumb-btn"
+                  aria-label="Play Blockchain Technology Session video (36 seconds)"
+                  data-video-title="Blockchain Technology Session"
+                  data-video-desc="Industry Connect highlights on distributed ledgers, smart contracts, and secure digital systems."
+                  data-video-src="images/Videos/Industry Connect/14_BLOCK CHAIN V2.mp4"
+                  data-video-poster="images/Videos/Industry Connect/posters/14_BLOCK CHAIN V2.jpg">
+                  <img src="images/Videos/Industry Connect/posters/14_BLOCK CHAIN V2.jpg"
+                    alt="Blockchain Technology Session" width="1024" height="576" loading="lazy" decoding="async">
+                  <span class="video-duration" aria-hidden="true">0:36</span>
+                  <span class="play-circle" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+                </button>
+                <div class="carousel-card-body">
+                  <span class="slide-tag">Emerging Tech</span>
+                  <h3>Blockchain Technology Session</h3>
+                  <p>Exploring decentralised systems, security, and real-world Web3 use cases.</p>
+                </div>
+              </article>
+
+              <article class="carousel-card" role="group" aria-roledescription="slide" aria-label="3 of 7"
+                data-marker-name="Go to slide 3: Finance &amp; Industry Workshop">
+                <button type="button" class="video-thumb-btn"
+                  aria-label="Play Finance &amp; Industry Workshop video (35 seconds)"
+                  data-video-title="Finance &amp; Industry Workshop"
+                  data-video-desc="Practical industry workshop connecting analytical thinking with modern financial and business decision-making."
+                  data-video-src="images/Videos/Industry Connect/17_FINANCE WORKSHOP V3.mp4"
+                  data-video-poster="images/Videos/Industry Connect/posters/17_FINANCE WORKSHOP V3.jpg">
+                  <img src="images/Videos/Industry Connect/posters/17_FINANCE WORKSHOP V3.jpg"
+                    alt="Finance &amp; Industry Workshop" width="1024" height="576" loading="lazy" decoding="async">
+                  <span class="video-duration" aria-hidden="true">0:35</span>
+                  <span class="play-circle" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+                </button>
+                <div class="carousel-card-body">
+                  <span class="slide-tag">Industry Workshop</span>
+                  <h3>Finance &amp; Industry Workshop</h3>
+                  <p>Domain experts sharing practical frameworks for tech-driven careers.</p>
+                </div>
+              </article>
+
+              <article class="carousel-card" role="group" aria-roledescription="slide" aria-label="4 of 7"
+                data-marker-name="Go to slide 4: Autism Awareness &amp; Inclusion">
+                <button type="button" class="video-thumb-btn"
+                  aria-label="Play Autism Awareness &amp; Inclusion video (1 minute 11 seconds)"
+                  data-video-title="Autism Awareness &amp; Inclusion"
+                  data-video-desc="Community-focused session on empathy, assistive awareness, and human-centred engineering."
+                  data-video-src="images/Videos/Industry Connect/13_AUTISM VIDEO V5.mp4"
+                  data-video-poster="images/Videos/Industry Connect/posters/13_AUTISM VIDEO V5.jpg">
+                  <img src="images/Videos/Industry Connect/posters/13_AUTISM VIDEO V5.jpg"
+                    alt="Autism Awareness &amp; Inclusion session" width="1024" height="576" loading="lazy"
+                    decoding="async">
+                  <span class="video-duration" aria-hidden="true">1:11</span>
+                  <span class="play-circle" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+                </button>
+                <div class="carousel-card-body">
+                  <span class="slide-tag">Social Impact</span>
+                  <h3>Autism Awareness &amp; Inclusion</h3>
+                  <p>Building empathy and inclusive thinking alongside technical education.</p>
+                </div>
+              </article>
+
+              <article class="carousel-card" role="group" aria-roledescription="slide" aria-label="5 of 7"
+                data-marker-name="Go to slide 5: Cognitive Health Seminar">
+                <button type="button" class="video-thumb-btn"
+                  aria-label="Play Cognitive Health Seminar video (1 minute)"
+                  data-video-title="Cognitive Health Seminar"
+                  data-video-desc="Interdisciplinary seminar bridging research, mental wellbeing, and scientific inquiry at S-VYASA."
+                  data-video-src="images/Videos/Industry Connect/140 SCHIZOPHRENIA.mp4"
+                  data-video-poster="images/Videos/Industry Connect/posters/140 SCHIZOPHRENIA.jpg">
+                  <img src="images/Videos/Industry Connect/posters/140 SCHIZOPHRENIA.jpg" alt="Cognitive Health Seminar"
+                    width="1024" height="576" loading="lazy" decoding="async">
+                  <span class="video-duration" aria-hidden="true">1:00</span>
+                  <span class="play-circle" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+                </button>
+                <div class="carousel-card-body">
+                  <span class="slide-tag">Research &amp; Wellness</span>
+                  <h3>Cognitive Health Seminar</h3>
+                  <p>Interdisciplinary perspectives on cognitive science and healthcare research.</p>
+                </div>
+              </article>
+
+              <article class="carousel-card" role="group" aria-roledescription="slide" aria-label="6 of 7"
+                data-marker-name="Go to slide 6: Creative &amp; Design Showcase">
+                <button type="button" class="video-thumb-btn"
+                  aria-label="Play Creative &amp; Design Showcase video (43 seconds)"
+                  data-video-title="Creative &amp; Design Showcase"
+                  data-video-desc="Highlights from S-VYASA student creative showcases and interdisciplinary campus events."
+                  data-video-src="images/Videos/Industry Connect/15_FASHION REEL V1.mp4"
+                  data-video-poster="images/Videos/Industry Connect/posters/15_FASHION REEL V1.jpg">
+                  <img src="images/Videos/Industry Connect/posters/15_FASHION REEL V1.jpg"
+                    alt="Creative &amp; Design Showcase" width="1024" height="576" loading="lazy" decoding="async">
+                  <span class="video-duration" aria-hidden="true">0:43</span>
+                  <span class="play-circle" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+                </button>
+                <div class="carousel-card-body">
+                  <span class="slide-tag">Campus Showcase</span>
+                  <h3>Creative &amp; Design Showcase</h3>
+                  <p>Celebrating student creativity, stage presence, and interdisciplinary talent.</p>
+                </div>
+              </article>
+
+              <article class="carousel-card" role="group" aria-roledescription="slide" aria-label="7 of 7"
+                data-marker-name="Go to slide 7: Theatre &amp; Communication Workshop">
+                <button type="button" class="video-thumb-btn"
+                  aria-label="Play Theatre &amp; Communication Workshop video (1 minute 15 seconds)"
+                  data-video-title="Theatre &amp; Communication Workshop"
+                  data-video-desc="Interactive theatre workshop developing confidence, teamwork, and leadership communication skills."
+                  data-video-src="images/Videos/Industry Connect/24_THEATRE WORKSHOP V3 FINAL.mp4"
+                  data-video-poster="images/Videos/Industry Connect/posters/24_THEATRE WORKSHOP V3 FINAL.jpg">
+                  <img src="images/Videos/Industry Connect/posters/24_THEATRE WORKSHOP V3 FINAL.jpg"
+                    alt="Theatre &amp; Communication Workshop" width="1024" height="576" loading="lazy" decoding="async">
+                  <span class="video-duration" aria-hidden="true">1:15</span>
+                  <span class="play-circle" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+                </button>
+                <div class="carousel-card-body">
+                  <span class="slide-tag">Leadership &amp; Soft Skills</span>
+                  <h3>Theatre &amp; Communication Workshop</h3>
+                  <p>Building expressive confidence, collaboration, and executive presence.</p>
+                </div>
+              </article>
+            </div>
+
+            <p class="visually-hidden" role="status" aria-live="polite"></p>
+            <nav class="carousel-markers" aria-label="Choose a session"></nav>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. Innovation & Student Projects
+         ===================================================================== -->
+    <section id="projects" class="section-block section-block--deferred" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="band-dark">
+          <div class="section-header">
+            <p class="eyebrow-label eyebrow-label--accent">STUDENT SPOTLIGHT</p>
+            <h2 id="projects-heading" class="section-title section-title--inverse">Driven by Ideas. Defined by
+              Achievements.</h2>
+            <p class="section-subtitle section-subtitle--inverse">From innovative thinking to national recognition,
+              explore the remarkable milestones achieved by our students, setting S-VYASA apart from other
+              <strong>colleges in Bangalore</strong>.
+            </p>
+          </div>
+
+          <div class="carousel" data-auto-slide="3800" aria-roledescription="carousel"
+            aria-label="Innovation and Student Achievements">
+            <div class="carousel-controls">
+              <button type="button" class="carousel-btn" data-direction="previous" aria-label="Previous achievement">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="carousel-btn" data-direction="next" aria-label="Next achievement">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <div class="carousel-track carousel-track--multi carousel-track--achievements" tabindex="0" role="group"
+              aria-label="Student achievement cards">
+              <article class="achievement-card" role="group" aria-roledescription="slide" aria-label="1 of 9"
+                data-marker-name="Go to achievement 1: Bugbash Winners Under the Trees">
+                <button type="button" class="achievement-thumb-btn" aria-label="View Bugbash Winners Under the Trees"
+                  data-video-title="Bugbash Winners Under the Trees"
+                  data-video-desc="S-VYASA B.Tech students winning the Bugbash coding and debugging challenge."
+                  data-video-img="images/web/achievements/Bugbash_Winners_Under_the_Trees.webp">
+                  <img src="images/web/achievements/Bugbash_Winners_Under_the_Trees.webp"
+                    alt="Bugbash Winners Under the Trees" width="640" height="799" loading="lazy" decoding="async">
+                </button>
+              </article>
+
+              <article class="achievement-card" role="group" aria-roledescription="slide" aria-label="2 of 9"
+                data-marker-name="Go to achievement 2: Hackathon Winners Team ZYPER">
+                <button type="button" class="achievement-thumb-btn" aria-label="View Hackathon Winners Team ZYPER"
+                  data-video-title="Hackathon Winners — Team ZYPER"
+                  data-video-desc="Team ZYPER from S-VYASA School of Engineering &amp; Technology winning top honours at the Hackathon."
+                  data-video-img="images/web/achievements/Hackathon_Winners__Team_ZYPER.webp">
+                  <img src="images/web/achievements/Hackathon_Winners__Team_ZYPER.webp"
+                    alt="Hackathon Winners Team ZYPER" width="640" height="799" loading="lazy" decoding="async">
+                </button>
+              </article>
+
+              <article class="achievement-card" role="group" aria-roledescription="slide" aria-label="3 of 9"
+                data-marker-name="Go to achievement 3: Hackfest Winners Securing 3rd Place">
+                <button type="button" class="achievement-thumb-btn"
+                  aria-label="View Hackfest Winners Securing 3rd Place" data-video-title="Hackfest Winners — 3rd Place"
+                  data-video-desc="S-VYASA student innovators securing 3rd place at Hackfest."
+                  data-video-img="images/web/achievements/Hackfest_Winners__Securing_3rd_Place.webp">
+                  <img src="images/web/achievements/Hackfest_Winners__Securing_3rd_Place.webp"
+                    alt="Hackfest Winners Securing 3rd Place" width="640" height="799" loading="lazy" decoding="async">
+                </button>
+              </article>
+
+              <article class="achievement-card" role="group" aria-roledescription="slide" aria-label="4 of 9"
+                data-marker-name="Go to achievement 4: AIR 17 at Turing Cup 2K26">
+                <button type="button" class="achievement-thumb-btn" aria-label="View AIR 17 at Turing Cup 2K26"
+                  data-video-title="AIR 17 at Turing Cup 2K26 — Jothinkumar B &amp; Ravi Sharma"
+                  data-video-desc="First-year S-VYASA CS students Jothinkumar B and Ravi Sharma ranked AIR 17 against 1,600+ teams at Turing Cup 2026."
+                  data-video-img="images/web/achievements/07.12.2026_12.13.34_REC.jpg">
+                  <img src="images/web/achievements/07.12.2026_12.13.34_REC.jpg"
+                    alt="First-year S-VYASA students Jothinkumar B and Ravi Sharma rank AIR 17 at Turing Cup 2K26"
+                    width="824" height="1024" loading="lazy" decoding="async">
+                </button>
+              </article>
+
+              <article class="achievement-card" role="group" aria-roledescription="slide" aria-label="5 of 9"
+                data-marker-name="Go to achievement 5: Kamisetty Devesh Kumar — ISKCON Kurnool Website">
+                <button type="button" class="achievement-thumb-btn" aria-label="View Student Excellence — Kamisetty Devesh Kumar"
+                  data-video-title="Student Excellence — Kamisetty Devesh Kumar"
+                  data-video-desc="Recognising Kamisetty Devesh Kumar for designing, building, and launching the official website of ISKCON Kurnool."
+                  data-video-img="images/web/achievements/07.12.2026_12.18.13_REC.jpg">
+                  <img src="images/web/achievements/07.12.2026_12.18.13_REC.jpg"
+                    alt="Student Excellence honouring Kamisetty Devesh Kumar for building the official ISKCON Kurnool website"
+                    width="841" height="1024" loading="lazy" decoding="async">
+                </button>
+              </article>
+
+              <article class="achievement-card" role="group" aria-roledescription="slide" aria-label="6 of 9"
+                data-marker-name="Go to achievement 6">
+                <button type="button" class="achievement-thumb-btn" aria-label="View Student Achievement 6"
+                  data-video-title="Student Innovation &amp; Achievement"
+                  data-video-desc="Recognising S-VYASA B.Tech students for technical excellence and competition wins."
+                  data-video-img="images/web/achievements/07.12.2026_12.18.35_REC.webp">
+                  <img src="images/web/achievements/07.12.2026_12.18.35_REC.webp"
+                    alt="S-VYASA Student Achievement highlight" width="568" height="710" loading="lazy"
+                    decoding="async">
+                </button>
+              </article>
+
+              <article class="achievement-card" role="group" aria-roledescription="slide" aria-label="7 of 9"
+                data-marker-name="Go to achievement 7">
+                <button type="button" class="achievement-thumb-btn" aria-label="View Student Achievement 7"
+                  data-video-title="Student Innovation &amp; Achievement"
+                  data-video-desc="Recognising S-VYASA B.Tech students for technical excellence and competition wins."
+                  data-video-img="images/web/achievements/07.12.2026_12.18.55_REC.webp">
+                  <img src="images/web/achievements/07.12.2026_12.18.55_REC.webp"
+                    alt="S-VYASA Student Achievement highlight" width="556" height="702" loading="lazy"
+                    decoding="async">
+                </button>
+              </article>
+
+              <article class="achievement-card" role="group" aria-roledescription="slide" aria-label="8 of 9"
+                data-marker-name="Go to achievement 8">
+                <button type="button" class="achievement-thumb-btn" aria-label="View Student Achievement 8"
+                  data-video-title="Student Innovation &amp; Achievement"
+                  data-video-desc="Recognising S-VYASA B.Tech students for technical excellence and competition wins."
+                  data-video-img="images/web/achievements/07.12.2026_12.24.31_REC.webp">
+                  <img src="images/web/achievements/07.12.2026_12.24.31_REC.webp"
+                    alt="S-VYASA Student Achievement highlight" width="520" height="685" loading="lazy"
+                    decoding="async">
+                </button>
+              </article>
+
+              <article class="achievement-card" role="group" aria-roledescription="slide" aria-label="9 of 9"
+                data-marker-name="Go to achievement 9">
+                <button type="button" class="achievement-thumb-btn" aria-label="View Student Achievement 9"
+                  data-video-title="Student Innovation &amp; Achievement"
+                  data-video-desc="Recognising S-VYASA B.Tech students for technical excellence and competition wins."
+                  data-video-img="images/web/achievements/07.12.2026_12.24.51_REC.webp">
+                  <img src="images/web/achievements/07.12.2026_12.24.51_REC.webp"
+                    alt="S-VYASA Student Achievement highlight" width="533" height="695" loading="lazy"
+                    decoding="async">
+                </button>
+              </article>
+            </div>
+
+            <p class="visually-hidden" role="status" aria-live="polite"></p>
+            <nav class="carousel-markers carousel-markers--dark" aria-label="Choose an achievement"></nav>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. Experience Life at S-VYASA (Combined Culturals & Academic Bento)
+         ===================================================================== -->
+    <section id="campus" class="section-block section-block--campus section-block--deferred"
+      aria-labelledby="campus-heading">
+      <div class="container campus-header">
+        <div>
+          <p class="eyebrow-label">CAMPUS LIFE</p>
+          <h2 id="campus-heading" class="section-title">Experience Life at S-VYASA.</h2>
+          <p class="section-subtitle">
+            From vibrant celebrations to meaningful connections, discover the experiences that make S-VYASA one of the
+            <strong>top universities in Bangalore</strong> to shape your future.
+          </p>
+          <div class="campus-pills">
+            <span class="campus-pill"><i class="fa-solid fa-check" aria-hidden="true"></i> Vibrant Campus Life</span>
+            <span class="campus-pill"><i class="fa-solid fa-check" aria-hidden="true"></i> Research Opportunities</span>
+            <span class="campus-pill"><i class="fa-solid fa-check" aria-hidden="true"></i> Global Exposure</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="campus-slideshow" id="campus-slideshow" role="group" aria-roledescription="carousel"
+          aria-label="Culturals and Academic Campus Gallery">
+          <div class="campus-slideshow-viewport">
+            <div class="campus-slideshow-track" id="campus-slideshow-track">
+
+              <button type="button" class="campus-slide"
+                data-video-title="Hon&rsquo;ble Prime Minister Shri Narendra Modi at S-VYASA Golden Jubilee"
+                data-video-desc="Hon&rsquo;ble Prime Minister Shri Narendra Modi as Chief Guest alongside S-VYASA leadership and dignitaries during the Golden Jubilee commemoration."
+                data-video-img="images/web/gallery/14090546-1600.webp">
+                <img src="images/web/gallery/14090546-1600.webp"
+                  srcset="images/web/gallery/14090546-800.webp 800w, images/web/gallery/14090546-1600.webp 1600w"
+                  sizes="(max-width: 768px) 94vw, 1200px"
+                  alt="Hon&rsquo;ble Prime Minister Shri Narendra Modi with dignitaries on stage at S-VYASA"
+                  width="1600" height="1097" loading="lazy" decoding="async" style="object-position: 50% 24%;">
+                <span class="campus-slide-tag">Golden Jubilee</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="PM Shri Narendra Modi Addressing S-VYASA"
+                data-video-desc="Hon&rsquo;ble Prime Minister Shri Narendra Modi delivering the keynote address at S-VYASA Deemed to be University&rsquo;s 50-year Golden Jubilee celebration."
+                data-video-img="images/web/gallery/14090558-1600.webp">
+                <img src="images/web/gallery/14090558-1600.webp"
+                  srcset="images/web/gallery/14090558-800.webp 800w, images/web/gallery/14090558-1600.webp 1600w"
+                  sizes="(max-width: 768px) 94vw, 1200px"
+                  alt="Hon&rsquo;ble Prime Minister Shri Narendra Modi speaking at the S-VYASA podium" width="1600"
+                  height="1172" loading="lazy" decoding="async" fetchpriority="low" style="object-position: 50% 34%;">
+                <span class="campus-slide-tag">Leadership &amp; Legacy</span>
+              </button>
+
+              <button type="button" class="campus-slide"
+                data-video-title="Golden Jubilee Memento Presentation to PM Shri Narendra Modi"
+                data-video-desc="S-VYASA leadership presenting the commemorative Swami Vivekananda statue to Hon&rsquo;ble Prime Minister Shri Narendra Modi on the Golden Jubilee of Prashanti Kutiram."
+                data-video-img="images/web/gallery/14090571-1600.webp">
+                <img src="images/web/gallery/14090571-1600.webp"
+                  srcset="images/web/gallery/14090571-800.webp 800w, images/web/gallery/14090571-1600.webp 1600w"
+                  sizes="(max-width: 768px) 94vw, 1200px"
+                  alt="S-VYASA leadership presenting a Swami Vivekananda statue memento to Hon&rsquo;ble Prime Minister Shri Narendra Modi"
+                  width="1600" height="1155" loading="lazy" decoding="async" fetchpriority="low"
+                  style="object-position: 50% 32%;">
+                <span class="campus-slide-tag">50 Years Legacy</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Sattva Global City Campus"
+                data-video-desc="Architectural view of S-VYASA's modern engineering campus on Mysore Road, Bengaluru."
+                data-video-img="images/web/campus/AB_01421.webp">
+                <img src="images/web/campus/AB_01421.webp" alt="Sattva Global City Campus overview" width="1600"
+                  height="900" loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Academic &amp; Campus</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Annual Cultural Fest"
+                data-video-desc="Students celebrating music, dance, and cultural heritage on stage at S-VYASA."
+                data-video-img="images/web/culturals/DSC01882.webp">
+                <img src="images/web/culturals/DSC01882.webp" alt="S-VYASA Annual Cultural Fest stage performance"
+                  width="1600" height="900" loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Culturals</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Smart Classrooms"
+                data-video-desc="Collaborative learning spaces and interactive academic studios."
+                data-video-img="images/web/campus/DSC04913.webp">
+                <img src="images/web/campus/DSC04913.webp" alt="Collaborative learning spaces at S-VYASA" width="1600"
+                  height="900" loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Academic</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Music &amp; Rhythm Night"
+                data-video-desc="Live bands and student musicians lighting up the campus amphitheatre."
+                data-video-img="images/web/culturals/DSC03311.webp">
+                <img src="images/web/culturals/DSC03311.webp" alt="Music and rhythm night at S-VYASA" width="1600"
+                  height="900" loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Culturals</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Engineering &amp; Tech Labs"
+                data-video-desc="Dedicated laboratories for computing, electronics, and applied research."
+                data-video-img="images/web/campus/DSC06260.webp">
+                <img src="images/web/campus/DSC06260.webp" alt="Engineering and technology labs" width="1600"
+                  height="900" loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Academic</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Performing Arts"
+                data-video-desc="Student performers showcasing choreography and live cultural ensembles."
+                data-video-img="images/web/culturals/DSC02203.webp">
+                <img src="images/web/culturals/DSC02203.webp" alt="Student performing arts showcase" width="1600"
+                  height="900" loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Culturals</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Campus Celebration &amp; Fest Finale"
+                data-video-desc="Memorable moments from S-VYASA's vibrant student community."
+                data-video-img="images/web/culturals/DSC06038.webp">
+                <img src="images/web/culturals/DSC06038.webp" alt="Students celebrating together on campus" width="1600"
+                  height="900" loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Culturals</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Academic &amp; Seminar Halls"
+                data-video-desc="Modern auditoriums hosting industry expert talks and technical symposiums."
+                data-video-img="images/web/campus/DSC06319.webp">
+                <img src="images/web/campus/DSC06319.webp" alt="Academic and seminar halls" width="1600" height="900"
+                  loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Academic</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Student Innovation Hubs"
+                data-video-desc="Spaces built for hackathons, team sprints, and capstone builds."
+                data-video-img="images/web/campus/DSC07957.webp">
+                <img src="images/web/campus/DSC07957.webp" alt="Student innovation hub" width="1600" height="900"
+                  loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Academic</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Faculty &amp; Research Mentorship"
+                data-video-desc="Faculty guiding B.Tech students through hands-on project milestones."
+                data-video-img="images/web/campus/DSC07581.webp">
+                <img src="images/web/campus/DSC07581.webp" alt="Faculty and student mentorship" width="1600"
+                  height="900" loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Academic</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Campus Environment"
+                data-video-desc="A focused, welcoming academic campus culture in Bengaluru."
+                data-video-img="images/web/campus/_FX33585.webp">
+                <img src="images/web/campus/_FX33585.webp" alt="S-VYASA campus environment" width="1600" height="900"
+                  loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Academic</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Cultural Ensemble"
+                data-video-desc="Inter-departmental cultural showcase bringing B.Tech cohorts together."
+                data-video-img="images/web/culturals/DSC02846.webp">
+                <img src="images/web/culturals/DSC02846.webp" alt="Cultural ensemble on campus" width="1600"
+                  height="900" loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Culturals</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Traditional &amp; Folk Arts"
+                data-video-desc="Celebrating India's diverse artistic traditions on campus."
+                data-video-img="images/web/culturals/DSC04467.webp">
+                <img src="images/web/culturals/DSC04467.webp" alt="Traditional and folk arts performance" width="1600"
+                  height="900" loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Culturals</span>
+              </button>
+
+              <button type="button" class="campus-slide" data-video-title="Student Clubs &amp; Theatre"
+                data-video-desc="Creative expression through drama, debate, and student clubs."
+                data-video-img="images/web/culturals/DSC05158.webp">
+                <img src="images/web/culturals/DSC05158.webp" alt="Student clubs and theatre showcase" width="1600"
+                  height="900" loading="lazy" decoding="async">
+                <span class="campus-slide-tag">Culturals</span>
+              </button>
+            </div>
+
+            <button type="button" class="campus-slide-nav campus-slide-nav--prev" data-slide-direction="previous"
+              aria-label="Previous campus photo">
+              <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="campus-slide-nav campus-slide-nav--next" data-slide-direction="next"
+              aria-label="Next campus photo">
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            </button>
+
+            <p class="campus-slide-counter">
+              <span id="campus-slide-current">1</span><span aria-hidden="true"> / </span><span
+                class="visually-hidden">of</span> <span id="campus-slide-total">17</span>
+            </p>
+          </div>
+
+          <div class="campus-slideshow-dots" id="campus-slide-dots" role="group" aria-label="Choose a campus photo">
+          </div>
+          <p class="visually-hidden campus-slideshow-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7b. Discover the S-VYASA Sattva Global City Campus Banner
+         ===================================================================== -->
+    <section id="discover-campus" class="section-block section-block--deferred"
+      aria-labelledby="discover-campus-heading">
+      <div class="container">
+        <div class="campus-banner-card">
+          <div class="campus-banner-media" aria-hidden="true">
+            <img src="images/web/techpark/techpark-1-1280.webp"
+              srcset="images/web/techpark/techpark-1-640.webp 640w, images/web/techpark/techpark-1-1280.webp 1280w"
+              sizes="(max-width: 768px) 100vw, 66vw" alt="" class="is-active" width="1280" height="960" loading="lazy"
+              decoding="async">
+            <img src="images/web/techpark/techpark-2-1280.webp"
+              srcset="images/web/techpark/techpark-2-640.webp 640w, images/web/techpark/techpark-2-1280.webp 1280w"
+              sizes="(max-width: 768px) 100vw, 66vw" alt="" width="1280" height="960" loading="lazy" decoding="async"
+              fetchpriority="low">
+            <img src="images/web/techpark/techpark-3-1280.webp"
+              srcset="images/web/techpark/techpark-3-640.webp 640w, images/web/techpark/techpark-3-1280.webp 1280w"
+              sizes="(max-width: 768px) 100vw, 66vw" alt="" width="1280" height="960" loading="lazy" decoding="async"
+              fetchpriority="low">
+          </div>
+          <div class="campus-banner-content">
+            <h2 id="discover-campus-heading" class="campus-banner-title">
+              Discover the S-VYASA<br>
+              Sattva Global City Campus
+            </h2>
+            <p class="campus-banner-subtitle">
+              A serene and inspiring campus for<br>
+              focused learning and growth.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         8. Frequently Asked Questions (7 Categories + Native Accordion)
+         ===================================================================== -->
+    <section id="faqs" class="section-block section-block--deferred" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow-label">GOT A QUESTION? WE HAVE THE ANSWERS!</p>
+          <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Find answers to your questions about programmes, eligibility, admissions, scholarships, placements and
+            campus life at S-VYASA.
+          </p>
+        </div>
+
+        <div class="faq-accordion-list">
+          <!-- 1. About S-VYASA -->
+          <details class="faq-item" open>
+            <summary>
+              <span class="faq-num">01</span>
+              <span>About S-VYASA</span>
+            </summary>
+            <div class="faq-answer">
+              <div class="faq-qa-group">
+                <div class="faq-qa">
+                  <h3>What is S-VYASA Deemed to be University&rsquo;s recognition and accreditation?</h3>
+                  <p>S-VYASA (Swami Vivekananda Yoga Anusandhana Samsthana) is a NAAC A+ accredited Deemed-to-be
+                    University in Bengaluru, recognised by the University Grants Commission (UGC) and approved by
+                    relevant statutory bodies for its engineering, computing, management, and allied health programmes.
+                  </p>
+                </div>
+                <div class="faq-qa">
+                  <h3>Where are the S-VYASA campuses located?</h3>
+                  <p>S-VYASA operates two campuses in Bengaluru: the Sattva Global City Campus (Mysore Road,
+                    Rajarajeshwari Nagar) housing the School of Engineering &amp; Technology, Computer Science,
+                    Management, and Allied Health Sciences, and the Prashanti Kutiram Campus (Jigani) dedicated to yoga,
+                    wellness, and research.</p>
+                </div>
+                <div class="faq-qa">
+                  <h3>What makes S-VYASA&rsquo;s academic credentials stand out?</h3>
+                  <p>With over 43 years of academic and research excellence, 120+ degree programmes, and 10,000+ alumni
+                    worldwide, S-VYASA blends rigorous industry-aligned technical education with holistic personal
+                    development.</p>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- 2. Programmes and Specialisations -->
+          <details class="faq-item">
+            <summary>
+              <span class="faq-num">02</span>
+              <span>Programmes and Specialisations</span>
+            </summary>
+            <div class="faq-answer">
+              <div class="faq-qa-group">
+                <div class="faq-qa">
+                  <h3>What UG and PG programmes are offered at the Sattva Global City Campus?</h3>
+                  <p>We offer Undergraduate programmes (B.Tech., BCA, BBA, B.Com. Integrated with ACCA, B.Sc.
+                    Psychology, and BOT) and Postgraduate programmes (M.Tech. including Working Professionals tracks,
+                    MCA, MBA Professional, and M.Sc.) across four specialised schools.</p>
+                </div>
+                <div class="faq-qa">
+                  <h3>What B.Tech. specialisations are available?</h3>
+                  <p>B.Tech. options include Computer Science &amp; Engineering (CSE), CSE (AI &amp; ML), CSE (IoT,
+                    Cyber Security &amp; Blockchain with AI), CSE (AI), AI &amp; ML, AI &amp; Data Science, Robotics
+                    &amp; AI, ECE with VLSI Design &amp; Semiconductor Technology, and EEE (EV Technology) with Mahindra
+                    Electric.</p>
+                </div>
+                <div class="faq-qa">
+                  <h3>What is the duration and curriculum structure of these degrees?</h3>
+                  <p>B.Tech. is a 4-year programme; BCA, BBA, B.Com., and B.Sc. are 3-year degrees; BOT is 4.5 years;
+                    and M.Tech., MCA, MBA Professional, and M.Sc. are 2-year postgraduate degrees. Every curriculum
+                    integrates core theory, lab practicums, industry workshops, and capstone projects.</p>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- 3. Eligibility and Admissions -->
+          <details class="faq-item">
+            <summary>
+              <span class="faq-num">03</span>
+              <span>Eligibility and Admissions</span>
+            </summary>
+            <div class="faq-answer">
+              <div class="faq-qa-group">
+                <div class="faq-qa">
+                  <h3>What are the academic eligibility requirements for UG and PG programmes?</h3>
+                  <p>For UG programmes (B.Tech., BCA, BBA, B.Com., B.Sc., BOT), candidates must have passed 10+2 or
+                    equivalent from a recognised board (with Physics and Mathematics mandatory for B.Tech.). For PG
+                    programmes (M.Tech., MCA, MBA, M.Sc.), a relevant recognised Bachelor&rsquo;s degree is required.
+                    Final-year students awaiting results may also apply.</p>
+                </div>
+                <div class="faq-qa">
+                  <h3>How does the selection and application process work?</h3>
+                  <p>The admission journey is a simple 4-step process: (1) Explore programmes and speak with an
+                    admission counsellor, (2) Submit your online application with supporting documents, (3) Complete the
+                    entrance test where applicable, and (4) Confirm your admission upon receiving the offer letter.</p>
+                </div>
+                <div class="faq-qa">
+                  <h3>When do admissions open and how can I check important dates?</h3>
+                  <p>Admissions for the 2027–28 academic year are open now. Connect with us on WhatsApp or call
+                    +91 80 6717 8000 for upcoming counselling rounds, entrance score cutoffs, and orientation dates.</p>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- 4. Scholarships and Financial Assistance -->
+          <details class="faq-item">
+            <summary>
+              <span class="faq-num">04</span>
+              <span>Scholarships and Financial Assistance</span>
+            </summary>
+            <div class="faq-answer">
+              <div class="faq-qa-group">
+                <div class="faq-qa">
+                  <h3>Are merit-based scholarships or fee waivers available?</h3>
+                  <p>Yes. S-VYASA offers merit-based scholarships, early-application benefits, and need-based financial
+                    assistance for eligible students as per university norms.</p>
+                </div>
+                <div class="faq-qa">
+                  <h3>How can I apply for scholarships and education loan support?</h3>
+                  <p>Scholarship eligibility is evaluated during the admission counselling and application review
+                    process. Our admissions office also provides documentation and guidance for education loans from
+                    leading banks.</p>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- 5. Placements and Career Opportunities -->
+          <details class="faq-item">
+            <summary>
+              <span class="faq-num">05</span>
+              <span>Placements and Career Opportunities</span>
+            </summary>
+            <div class="faq-answer">
+              <div class="faq-qa-group">
+                <div class="faq-qa">
+                  <h3>What placement and career support does S-VYASA provide?</h3>
+                  <p>Students receive dedicated career guidance, resume-building workshops, aptitude training, technical
+                    mock interviews, and placement assistance through S-VYASA&rsquo;s Career &amp; Placement Cell.</p>
+                </div>
+                <div class="faq-qa">
+                  <h3>Do students get internship and industry exposure before graduation?</h3>
+                  <p>Yes. Programmes integrate live industry projects, hackathons, technical seminars, and
+                    summer/final-semester internships with technology and corporate partners to ensure graduates are
+                    industry-ready.</p>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- 6. Campus and Student Life -->
+          <details class="faq-item">
+            <summary>
+              <span class="faq-num">06</span>
+              <span>Campus and Student Life</span>
+            </summary>
+            <div class="faq-answer">
+              <div class="faq-qa-group">
+                <div class="faq-qa">
+                  <h3>What facilities are available at the Sattva Global City Campus?</h3>
+                  <p>The Mysore Road campus features modern smart classrooms, specialised engineering and computing
+                    laboratories, seminar halls, innovation hubs, a well-stocked library, and collaborative student
+                    spaces.</p>
+                </div>
+                <div class="faq-qa">
+                  <h3>What clubs, cultural events, and sports activities can students join?</h3>
+                  <p>Students actively participate in technical clubs, hackathons, robotics showcases, theatre and
+                    performing arts, annual cultural fests, and sports activities, fostering a vibrant and inclusive
+                    campus community.</p>
+                </div>
+                <div class="faq-qa">
+                  <h3>Is hostel or accommodation support available?</h3>
+                  <p>Yes. Hostel and residential accommodation guidance is available for outstation students. Reach out
+                    to our admissions counsellor for room availability, facilities, and fee details.</p>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- 7. Learning and Academic Support -->
+          <details class="faq-item">
+            <summary>
+              <span class="faq-num">07</span>
+              <span>Learning and Academic Support</span>
+            </summary>
+            <div class="faq-answer">
+              <div class="faq-qa-group">
+                <div class="faq-qa">
+                  <h3>How do faculty and industry experts support student learning?</h3>
+                  <p>Students learn from experienced faculty mentors alongside regular Industry Expert Sessions, guest
+                    lectures, and technical workshops led by domain practitioners in AI, robotics, cloud, blockchain,
+                    and finance.</p>
+                </div>
+                <div class="faq-qa">
+                  <h3>Are hands-on projects and industry certifications included?</h3>
+                  <p>Yes. Practical learning is embedded through lab modules, interdisciplinary hackathons, capstone
+                    projects, and integrated certification pathways such as ACCA for B.Com. and specialised tech tracks
+                    in B.Tech., BCA, MCA, and M.Sc.</p>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       8. Site Footer
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/brand/Logo White.svg" alt="S-VYASA Deemed to be University" width="160" height="44"
+          loading="lazy">
+        <p class="footer-meta">
+          Sattva Global City Campus, Mysore Road, Bengaluru &middot; &copy; 2026 S-VYASA Deemed to be University
+        </p>
+      </div>
+
+      <div class="footer-contact">
+        <a href="tel:+918067178000">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          +91 80 6717 8000
+        </a>
+        <a href="https://wa.me/918067178000" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          WhatsApp Connect
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       9. Sticky Footer Bar
+       ===================================================================== -->
+  <aside class="sticky-bar" aria-label="Quick admission actions">
+    <div class="container sticky-bar-inner">
+      <div class="sticky-links">
+        <a href="https://wa.me/918067178000" target="_blank" rel="noopener noreferrer"
+          class="sticky-action sticky-action--whatsapp" aria-label="Chat on WhatsApp">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+
+      <a href="tel:+918067178000" class="pill pill-orange">
+        Call Admissions <i class="fa-solid fa-phone" aria-hidden="true"></i>
+      </a>
+    </div>
+  </aside>
+
+  <!-- =====================================================================
+       10. Native Media / Brochure Dialog
+       ===================================================================== -->
+  <dialog id="media-dialog" class="media-dialog" closedby="any" aria-labelledby="media-dialog-title">
+    <div class="media-dialog-head">
+      <h3 id="media-dialog-title">Session Preview</h3>
+      <form method="dialog">
+        <button type="submit" class="dialog-close-btn" aria-label="Close dialog">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </form>
+    </div>
+    <div class="media-dialog-body">
+      <div class="video-preview-stage" id="video-preview-stage">
+        <img id="media-dialog-img" src="images/web/campus/AB_01421.webp" alt="" width="1600" height="900" loading="lazy"
+          decoding="async">
+        <div class="video-preview-overlay" id="media-dialog-overlay">
+          <i class="fa-solid fa-circle-play" aria-hidden="true"></i>
+          <span>S-VYASA B.Tech Industry Connect Showcase</span>
+        </div>
+        <video id="media-dialog-video" controls playsinline preload="metadata" width="640" height="360" hidden></video>
+      </div>
+      <p id="media-dialog-desc" class="dialog-desc"></p>
+      <form method="dialog" class="dialog-actions">
+        <button type="submit" class="pill pill-know">Close</button>
+        <button type="button" id="dialog-apply-btn" class="pill pill-orange" data-open-apply-modal>
+          Apply Now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- =====================================================================
+       11. Native S-VYASA 2027 Admission Portal Dialog (Steps 1 & 2)
+       ===================================================================== -->
+  <dialog id="apply-dialog" class="media-dialog portal-dialog" closedby="any" aria-labelledby="apply-dialog-title">
+    <button type="button" id="portal-modal-close" class="portal-close-btn" aria-label="Close application portal">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+
+    <!-- View A: Split-Pane Verify Mobile & Role/Status -->
+    <div id="portal-auth-view" class="portal-split">
+      <aside class="portal-brand-pane">
+        <div>
+          <img src="images/brand/Logo White.svg" alt="S-VYASA Deemed to be University NAAC A+" width="210" height="41"
+            class="portal-brand-logo">
+          <p class="portal-eyebrow">ADMISSIONS 2027&ndash;2028</p>
+          <h2 class="portal-brand-title">S-VYASA 2027<br>ADMISSION PORTAL</h2>
+          <p class="portal-brand-copy">
+            Graduate with industry-ready skills, hands-on projects, and holistic growth inside a live tech park in
+            Bengaluru.
+          </p>
+          <ul class="portal-perks">
+            <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i> <span>1-on-1 Free Admission
+                Counselling</span></li>
+            <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i> <span>Merit Scholarships up to 50%</span>
+            </li>
+            <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i> <span>Resume Anytime with Your Mobile
+                Number</span></li>
+          </ul>
+        </div>
+        <p class="portal-brand-foot">NAAC A+ Accredited &middot; Global City Campus, Bengaluru</p>
+      </aside>
+
+      <div class="portal-form-pane">
+        <!-- QA Test Mode Bar -->
+        <div class="portal-test-banner" role="note">
+          <span class="portal-test-tag"><i class="fa-solid fa-flask" aria-hidden="true"></i> TEST FORM &middot; DEMO
+            MODE</span>
+          <div class="portal-test-actions">
+            <button type="button" id="portal-fill-test" class="portal-link-btn">Fill Test Data</button>
+            <button type="button" id="portal-reset-auth" class="portal-link-btn">Reset</button>
+          </div>
+        </div>
+
+        <!-- Stepper -->
+        <div class="portal-stepper" aria-label="Application steps">
+          <span id="stepper-pill-1" class="portal-step-pill is-active">1. Verify Mobile</span>
+          <span class="portal-step-line" aria-hidden="true"></span>
+          <span id="stepper-pill-2" class="portal-step-pill">2. Role &amp; Status</span>
+        </div>
+
+        <h3 id="apply-dialog-title" class="portal-form-heading">Apply for S-VYASA</h3>
+
+        <!-- Step 1: Verify Mobile -->
+        <div id="portal-step-1">
+          <p class="portal-form-sub">Verify your WhatsApp or mobile number to begin or resume your application.</p>
+
+          <form id="portal-step1-form" class="lead-form" novalidate>
+            <div class="form-field">
+              <label for="apply-full-name" class="form-label">Full name <span aria-hidden="true">*</span></label>
+              <input id="apply-full-name" name="fullName" type="text" class="field portal-field"
+                value="Aarav Kumar Sharma" placeholder="Enter your full name" autocomplete="name">
+            </div>
+
+            <div class="form-field">
+              <label for="apply-email" class="form-label">Email ID <span aria-hidden="true">*</span></label>
+              <input id="apply-email" name="email" type="email" inputmode="email" class="field portal-field"
+                value="test.applicant@example.com" placeholder="you@example.com" autocomplete="email" autocorrect="off"
+                autocapitalize="none" spellcheck="false" enterkeyhint="next">
+            </div>
+
+            <div class="form-field">
+              <label for="apply-mobile-number" class="form-label">Mobile / WhatsApp number <span
+                  aria-hidden="true">*</span></label>
+              <div class="portal-phone-group">
+                <select id="apply-country-code" name="countryCode" class="portal-country-select"
+                  aria-label="Country code">
+                  <option value="+91" selected>+91</option>
+                  <option value="+1">+1</option>
+                  <option value="+44">+44</option>
+                  <option value="+971">+971</option>
+                  <option value="+65">+65</option>
+                </select>
+                <input id="apply-mobile-number" name="mobile" type="tel" inputmode="numeric" maxlength="10"
+                  class="portal-phone-input" value="9876543210" placeholder="Enter 10-digit mobile number"
+                  autocomplete="tel-national">
+              </div>
+            </div>
+
+            <label class="portal-consent">
+              <input id="apply-consent" type="checkbox" checked>
+              <span>I agree to be contacted by <strong>S-VYASA Deemed-to-be University</strong> regarding admissions via
+                call, email, or WhatsApp.</span>
+            </label>
+
+            <div id="portal-otp-box" class="portal-otp-box" hidden>
+              <div class="portal-otp-head">
+                <label for="apply-otp-input" class="form-label">Enter 6-digit Verification OTP</label>
+                <button type="button" id="portal-change-phone" class="portal-link-btn">Change number</button>
+              </div>
+              <input id="apply-otp-input" type="text" inputmode="numeric" maxlength="6" class="field portal-field"
+                value="123456" placeholder="Enter 6-digit OTP (any value in test mode)" autocomplete="one-time-code"
+                autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="done">
+              <p id="portal-otp-hint" class="portal-otp-hint">Test mode: OTP pre-filled for <strong
+                  id="portal-otp-phone"></strong> (any code or blank accepted).</p>
+              <p id="portal-otp-error" class="portal-otp-error" role="alert" hidden></p>
+            </div>
+
+            <button type="submit" id="portal-step1-submit" class="pill pill-orange lead-submit">
+              SEND VERIFICATION OTP <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+
+            <button type="button" id="portal-skip-otp" class="portal-skip-btn">
+              Quick Test: Skip OTP &amp; Continue <i class="fa-solid fa-forward-step" aria-hidden="true"></i>
+            </button>
+
+            <p class="portal-confidential">Test form &mdash; no live data is submitted or sent.</p>
+          </form>
+        </div>
+
+        <!-- Step 2: Role & Status -->
+        <div id="portal-step-2" hidden>
+          <p class="portal-verified-badge" role="status">
+            <i class="fa-solid fa-check" aria-hidden="true"></i>
+            <span>Phone verified successfully (<span id="portal-verified-phone">+91</span>)</span>
+          </p>
+
+          <form id="portal-step2-form" class="lead-form" novalidate>
+            <fieldset class="portal-fieldset">
+              <legend class="form-label">Are you a student or a parent/guardian? <span aria-hidden="true">*</span>
+              </legend>
+              <div class="portal-role-grid">
+                <label class="portal-role-card">
+                  <input type="radio" name="applicantRole" value="Student" checked>
+                  <span>Student</span>
+                </label>
+                <label class="portal-role-card">
+                  <input type="radio" name="applicantRole" value="Parent / Guardian">
+                  <span>Parent / Guardian</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-field">
+              <label for="apply-academic-status" class="form-label">What is your current academic status? <span
+                  aria-hidden="true">*</span></label>
+              <select id="apply-academic-status" name="academicStatus" class="field portal-field">
+                <option value="Class 12" selected>Class 12</option>
+                <option value="Class 12 Passed / Drop Year">Class 12 Passed / Drop Year</option>
+                <option value="Diploma">Diploma</option>
+                <option value="Graduate">Graduate</option>
+                <option value="Working Professional">Working Professional</option>
+              </select>
+            </div>
+
+            <div class="portal-role-grid">
+              <div class="form-field">
+                <label for="apply-programme-level" class="form-label">Programme Level <span
+                    aria-hidden="true">*</span></label>
+                <select id="apply-programme-level" name="programmeLevel" class="field portal-field">
+                  <option value="ug" selected>Undergraduate (UG)</option>
+                  <option value="pg">Postgraduate (PG)</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="apply-degree" class="form-label">Degree <span aria-hidden="true">*</span></label>
+                <select id="apply-degree" name="degree" class="field portal-field"></select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="apply-preferred-programme" class="form-label">Choose Programme (Global City Campus) <span
+                  aria-hidden="true">*</span></label>
+              <select id="apply-preferred-programme" name="programme" class="field portal-field"></select>
+            </div>
+
+            <button type="submit" class="pill pill-orange lead-submit">
+              APPLY NOW <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="app.js" defer></script>
+</body>
+
+</html>

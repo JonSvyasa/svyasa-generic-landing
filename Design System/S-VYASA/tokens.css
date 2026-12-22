@@ -1,0 +1,117 @@
+/* S-VYASA Design System — generated from tokens.json */
+:root, [data-theme="light"] {
+  --color-super-black: #000000; /* Pure black; rarely used — prefer color-black for text and dark sections. */
+  --color-black: #231f20; /* Near-black brand ink: body text on color-white (16.3:1) and color-three (15.5:1); ground of the dark News & Events section. */
+  --color-one: #f39625; /* Brand orange — primary accent, filled CTAs, hover state for links, dates on the dark News section (7.1:1 on color-black). Source pair kept as-is: white text on orange buttons and orange text on white are 2.3:1, below 4.5:1 — keep orange text on white to large display words or decoration. */
+  --color-two: #293882; /* Brand indigo — eyebrow labels, secondary buttons, footer ground. Text on color-white 10.6:1, on color-three 10.1:1; white text on indigo 10.6:1. */
+  --color-three: #fcfaeb; /* Warm cream — soft section backgrounds and card fills (faculty cards, Why S-VYASA band). */
+  --color-white: #ffffff; /* Page ground and card surface; text on color-two, color-black and photo bands. */
+  --color-grey: #ececec; /* Hairline dividers and light separators. */
+  --color-pureGrey: #707070; /* Secondary captions on color-white (4.95:1) and color-three (4.72:1). Darkened from the website's #808080 (3.9:1), which was below 4.5:1. */
+  --color-alert-red: #da2032; /* Fixed "Apply / Fee" ribbon buttons only; white text on it 5.0:1. */
+  --color-alert-red-hover: #a70b1a; /* Hover state of the red ribbon buttons; white text 7.8:1. */
+  --text-body: var(--color-black); /* Default body copy on surface-page, surface-soft and surface-card. */
+  --text-inverse: var(--color-white); /* Text on surface-dark, surface-footer and photo bands. */
+  --text-accent: var(--color-one); /* Accent words and dates on surface-dark; not for small text on white (2.3:1). */
+  --surface-page: var(--color-white); /* Page background. */
+  --surface-soft: var(--color-three); /* Soft cream sections and rounded bands. */
+  --surface-dark: var(--color-black); /* Dark News & Events section. */
+  --surface-footer: var(--color-two); /* Footer ground (white text, orange hover). */
+  --surface-card: var(--color-white); /* Card fill on cream or photo grounds. */
+  --link-default: var(--color-black); /* Link text at rest. */
+  --link-hover: var(--color-one); /* Link text on hover (transition .4s). */
+  --shadow-card: rgba(0, 0, 0, 0.35) 0px 5px 15px; /* White highlight boxes on cream. */
+  --shadow-soft-orange: 0 20px 60px 0 #f3962533; /* Why S-VYASA feature boxes on cream. */
+  --shadow-site: 0 2px 5px 0 rgba(0, 0, 0, .12); /* Site container. */
+  --shadow-cta: 0 10px 35px rgba(0, 0, 0, 0.35); /* Hero/slider CTA buttons (Button lg). */
+}
+:root {
+  --section-pad-y: 100px; /* Standard vertical padding of homepage sections. */
+  --section-pad-y-sm: 80px; /* Tighter section padding. */
+  --band-pad: 80px; /* Inner padding of rounded bands (About, Placement). */
+  --band-pad-sm: 50px; /* Footer CTA band padding. */
+  --radius-band: 20px; /* Rounded section bands, cards and images. */
+  --radius-card: 15px; /* Highlight / placement boxes. */
+  --radius-pill: 100px; /* Every button and avatar image. */
+  --radius-tab-btn: 5px; /* Fixed red ribbon buttons (applied 5px 5px 0 0). */
+  --font-main: 'Poppins', sans-serif;
+  --text-hero: 700 72px/78px var(--font-main); /* Hero slide headlines only — the one bold display size. */
+  --text-display: 400 60px/66px var(--font-main); /* Section statements (SectionHeading lg). Large but never bold. */
+  --text-statement-md: 400 34px/40px var(--font-main); /* Medium section statement (SectionHeading md). */
+  --text-cta-heading: 400 31px/1.4 var(--font-main); /* Footer CTA band heading, white on the photo band. */
+  --text-subheading: 400 20px/1.4 var(--font-main); /* Card titles and sub-headings (400–500). */
+  --text-eyebrow: 400 18px/1.4 var(--font-main); /* Uppercase eyebrow above a statement, in color-two (orange color-one on dark sections). Set text-transform: uppercase. */
+  --text-footer: 400 15px/1.4 var(--font-main); /* Footer links on surface-footer. */
+  --text-button-lg: 500 16px/1.4 var(--font-main); /* Hero/slider pill CTAs (Button size lg). */
+  --text-button: 400 12px/1.4 var(--font-main); /* Standard pill buttons, ALL-CAPS for CTAs. */
+}
+.hero {
+  font-family: var(--font-main);
+  font-size: 72px;
+  line-height: 78px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.display {
+  font-family: var(--font-main);
+  font-size: 60px;
+  line-height: 66px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.statement-md {
+  font-family: var(--font-main);
+  font-size: 34px;
+  line-height: 40px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.cta-heading {
+  font-family: var(--font-main);
+  font-size: 31px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.subheading {
+  font-family: var(--font-main);
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.eyebrow {
+  font-family: var(--font-main);
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.footer {
+  font-family: var(--font-main);
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-main);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.button-lg {
+  font-family: var(--font-main);
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.button {
+  font-family: var(--font-main);
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}

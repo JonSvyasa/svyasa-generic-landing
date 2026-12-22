@@ -1,0 +1,19 @@
+<!-- @dsCard group="Actions" height=150 subtitle="Pill CTAs — orange/indigo, filled/outline, md/lg" -->
+<div id="root"></div>
+<script>
+(function () {
+  var h = React.createElement;
+  var DS = window.SVYASADesignSystem_80490c;
+  var B = DS.Button;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h('div', {style: {display: 'flex', flexDirection: 'column', gap: 18, padding: '20px 24px', fontFamily: 'var(--font-main)'}},
+      h('div', {style: {display: 'flex', gap: 14, alignItems: 'center', flexWrap: 'wrap'}},
+        h(B, {variant: 'one', fill: true}, 'APPLY NOW'),
+        h(B, {variant: 'one', fill: false}, 'Explore more'),
+        h(B, {variant: 'two', fill: true}, 'ADMISSIONS'),
+        h(B, {variant: 'two', fill: false}, 'Contact Us')),
+      h('div', {style: {display: 'flex', gap: 14, alignItems: 'center'}},
+        h(B, {variant: 'one', size: 'lg'}, 'APPLY NOW'),
+        h(B, {variant: 'two', size: 'lg'}, 'ADMISSIONS'))));
+})();
+</script>

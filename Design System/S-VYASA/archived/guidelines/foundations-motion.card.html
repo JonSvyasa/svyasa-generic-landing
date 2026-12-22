@@ -1,0 +1,20 @@
+<!-- @dsCard group="Foundations" viewport="700x140" subtitle="all .4s ease — hover inverts color" name="Motion & Hover" -->
+<!DOCTYPE html>
+<html><head><link rel="stylesheet" href="../styles.css">
+<style>
+a{color:var(--link-default)}a:hover{color:var(--link-hover)}
+.b{border:2px solid var(--color-one);background:var(--color-one);color:#fff;border-radius:100px;padding:5px 18px;font-size:12px;transition:var(--transition-all);cursor:pointer;display:inline-block}
+.b:hover{background:#fff;color:var(--color-one)}
+.l{transition:var(--transition-all);font-size:14px;color:var(--color-black);cursor:pointer}
+.l:hover{color:var(--color-one)}
+.f{transition:var(--transition-all);font-size:14px;color:#fff;cursor:pointer}
+.f:hover{color:var(--color-one);padding-left:2px}
+</style></head>
+<body style="margin:0;font-family:var(--font-main);color:var(--text-body)">
+<div style="display:flex;gap:28px;align-items:center;padding:24px;height:140px;box-sizing:border-box">
+  <div style="text-align:center"><span class="b">APPLY NOW</span><div style="font-size:11px;color:var(--color-pureGrey);margin-top:10px">buttons invert fill ↔ outline</div></div>
+  <div style="text-align:center"><span class="l">Explore Our Programs</span><div style="font-size:11px;color:var(--color-pureGrey);margin-top:10px">links: black → orange</div></div>
+  <div style="text-align:center;background:var(--color-two);border-radius:12px;padding:14px 20px"><span class="f">Admissions</span><div style="font-size:11px;color:#ffffffaa;margin-top:10px">footer: orange + 2px indent</div></div>
+  <div style="font-size:12px;color:var(--color-pureGrey)">everything eases<br><code>all .4s ease</code><br>no bounces</div>
+</div>
+</body></html>

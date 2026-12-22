@@ -1,0 +1,44 @@
+/* S-VYASA — values tokens.json cannot hold (gradient, composite borders, motion, type sizes as variables).
+   Colors, spacing, radii, shadows and the Poppins family live in tokens.json.
+   Google Fonts (Poppins) loads via direct <link> in HTML <head> to avoid CSS @import chains. */
+:root {
+  /* Brand gradient (About band) */
+  --gradient-brand: linear-gradient(90deg, #293882 0, #f39625 100%);
+
+  /* Base body: 14px / 400, line-height 22px, paragraphs are text-align: justify */
+  --font-size: 14px;
+  --font-weight: 400;
+  --line-height-body: 22px;
+
+  /* Scale (from site usage) */
+  --text-hero: 72px;
+  --text-display: 60px;
+  --text-h2-cta: 31px;
+  --text-section-sub: 20px;
+  --text-eyebrow: 18px;
+  --text-footer: 15px;
+  --text-button: 12px;
+  --text-button-lg: 16px;
+
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Borders */
+  --border-button: 2px solid;
+  --border-faculty: 0.5px solid #F39625;
+
+  /* Motion — everything eases over .4s */
+  --transition-all: all .4s ease;
+  --transition-color: color .4s, background-color .4s;
+  --transition-slow: all 0.5s ease-out;
+}
+body {
+  font-family: var(--font-main);
+  font-size: var(--font-size);
+  font-weight: var(--font-weight);
+  color: var(--text-body);
+}
+::selection { background: var(--color-one); color: var(--color-white); }

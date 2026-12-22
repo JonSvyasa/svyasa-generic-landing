@@ -1,0 +1,14 @@
+<!-- @dsCard group="Site" height=200 subtitle="Photo band above the footer with pill CTAs" -->
+<div id="root"></div>
+<script>
+(function () {
+  var h = React.createElement;
+  var DS = window.SVYASADesignSystem_80490c;
+  var B = DS.Button;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h('div', {style: {padding: 16}},
+      h(DS.CtaBand, {image: '/_blob/ee283a79a80750e7d3c5e8311051e0ec'},
+        h(B, {variant: 'one', fill: true}, 'Apply now for Global City Campus'),
+        h(B, {variant: 'one', fill: true}, 'Apply now for Prashanti Campus'))));
+})();
+</script>

@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S-VYASA 2027 Admission Portal &middot; Student Details</title>
+  <meta name="description"
+    content="S-VYASA Deemed to be University 2027–2028 Admission Portal — Global City Campus, Bengaluru.">
+  <link rel="icon" type="image/svg+xml" href="images/brand/Logo Maroon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,900;1,400&display=swap">
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" as="style"
+    crossorigin onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  </noscript>
+  <link rel="stylesheet" href="Design System/S-VYASA/tokens.css">
+  <link rel="stylesheet" href="Design System/S-VYASA/components/bundle.css">
+  <link rel="stylesheet" href="performance-palette.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="portal-page">
+  <a href="#portal-main" class="skip-link visually-hidden">Skip to application form</a>
+
+  <header class="portal-topbar">
+    <div class="portal-topbar-inner">
+      <a href="index.html" aria-label="Return to S-VYASA Landing Page">
+        <img src="images/brand/Logo Maroon.svg" alt="S-VYASA Deemed to be University NAAC A+" width="168" height="33">
+      </a>
+      <div class="portal-topbar-actions">
+        <span class="portal-test-tag"><i class="fa-solid fa-flask" aria-hidden="true"></i> TEST MODE</span>
+        <button type="button" id="portal-reset-test" class="portal-top-btn">Reset Test</button>
+        <a href="tel:+918067178000" class="portal-top-btn">Contact Us</a>
+        <a href="index.html#admission-journey" class="portal-top-btn">Admission Process</a>
+        <a href="index.html" class="portal-top-btn">Back to Site</a>
+        <span class="portal-autosave-pill" id="portal-autosave-status">Autosave active</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="portal-main" class="portal-workspace">
+    <h1 class="visually-hidden" id="portal-workspace-heading" tabindex="-1">S-VYASA 2027 Admission Portal</h1>
+    <div class="portal-grid">
+      <!-- Left 7-Step Rail -->
+      <aside class="portal-rail" aria-label="Application sections">
+        <ol class="portal-rail-steps" id="portal-rail-steps">
+          <li>
+            <button type="button" class="portal-rail-step is-active" data-portal-step="1" aria-current="step">
+              <span class="portal-rail-num">1</span>
+              <span>Student Details</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="portal-rail-step" data-portal-step="2">
+              <span class="portal-rail-num">2</span>
+              <span>Application Fee</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="portal-rail-step" data-portal-step="3">
+              <span class="portal-rail-num">3</span>
+              <span>Student Profile</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="portal-rail-step" data-portal-step="4">
+              <span class="portal-rail-num">4</span>
+              <span>Exam Slot Selection</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="portal-rail-step" data-portal-step="5">
+              <span class="portal-rail-num">5</span>
+              <span>Merit Summary</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="portal-rail-step" data-portal-step="6">
+              <span class="portal-rail-num">6</span>
+              <span>Examination</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="portal-rail-step" data-portal-step="7">
+              <span class="portal-rail-num">7</span>
+              <span>Admission</span>
+            </button>
+          </li>
+        </ol>
+
+        <div class="portal-rail-links">
+          <a href="#portal-hiring-partners" class="portal-rail-link">Hiring Partners</a>
+          <a href="#portal-labs-card" class="portal-rail-link">Innovation &amp; Labs</a>
+        </div>
+      </aside>
+
+      <!-- Center 7-Step Application Panels -->
+      <div class="portal-center">
+        <!-- Step 1: Student Details -->
+        <section class="portal-card" data-portal-panel="1" aria-labelledby="portal-details-title">
+          <div class="portal-card-head">
+            <div>
+              <h2 id="portal-details-title" tabindex="-1">Student Details</h2>
+              <p>Global City Campus, Bengaluru &middot; Every field autosaves on blur.</p>
+              <p id="portal-selected-meta" class="portal-selected-meta" hidden></p>
+            </div>
+            <span class="portal-verified-chip">Verified: <strong id="portal-chip-phone">+919876543210</strong></span>
+          </div>
+
+          <form id="portal-details-form" class="portal-details-form" novalidate>
+            <div class="portal-name-row">
+              <div class="form-field">
+                <label for="portal-first-name" class="form-label">First Name <span aria-hidden="true">*</span></label>
+                <input id="portal-first-name" name="firstName" type="text" class="field portal-field"
+                  value="Aarav" placeholder="First Name" autocomplete="given-name" enterkeyhint="next">
+              </div>
+              <div class="form-field">
+                <label for="portal-middle-name" class="form-label">Middle Name</label>
+                <input id="portal-middle-name" name="middleName" type="text" class="field portal-field"
+                  value="Kumar" placeholder="Optional" autocomplete="additional-name" enterkeyhint="next">
+              </div>
+              <div class="form-field">
+                <label for="portal-last-name" class="form-label">Last Name <span aria-hidden="true">*</span></label>
+                <input id="portal-last-name" name="lastName" type="text" class="field portal-field"
+                  value="Sharma" placeholder="Last Name" autocomplete="family-name" enterkeyhint="next">
+              </div>
+            </div>
+
+            <div class="portal-two-col">
+              <div class="form-field">
+                <label for="portal-email-readonly" class="form-label">Email ID <span aria-hidden="true">*</span></label>
+                <input id="portal-email-readonly" name="email" type="email" inputmode="email" class="field portal-field"
+                  value="test.applicant@example.com" placeholder="you@example.com" autocomplete="email"
+                  autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next">
+              </div>
+              <div class="form-field">
+                <label for="portal-phone-readonly" class="form-label">Verified Phone (Read-Only)</label>
+                <input id="portal-phone-readonly" name="phone" type="tel" class="field portal-field portal-field--verified"
+                  value="+919876543210" autocomplete="tel" readonly>
+              </div>
+            </div>
+
+            <div class="portal-two-col">
+              <div class="form-field">
+                <label for="portal-state" class="form-label">State</label>
+                <select id="portal-state" name="state" class="field portal-field" autocomplete="address-level1">
+                  <option value="">Select state</option>
+                  <option value="Karnataka" selected>Karnataka</option>
+                  <option value="Andhra Pradesh">Andhra Pradesh</option>
+                  <option value="Tamil Nadu">Tamil Nadu</option>
+                  <option value="Telangana">Telangana</option>
+                  <option value="Kerala">Kerala</option>
+                  <option value="Maharashtra">Maharashtra</option>
+                  <option value="Delhi NCR">Delhi NCR</option>
+                  <option value="Gujarat">Gujarat</option>
+                  <option value="Rajasthan">Rajasthan</option>
+                  <option value="Uttar Pradesh">Uttar Pradesh</option>
+                  <option value="West Bengal">West Bengal</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="portal-city" class="form-label">City</label>
+                <input id="portal-city" name="city" type="text" class="field portal-field" value="Bengaluru"
+                  placeholder="Your city" autocomplete="address-level2" enterkeyhint="done">
+              </div>
+            </div>
+
+            <div class="portal-save-row">
+              <p id="portal-save-status" class="portal-save-msg" role="status" aria-live="polite" hidden></p>
+              <button type="submit" class="pill pill-orange">
+                SAVE &amp; PROCEED <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </form>
+
+          <!-- Counsellor Banner -->
+          <div class="portal-counsellor-banner">
+            <h2>Talk to Our Admissions Counsellors</h2>
+            <p>Connect with our Global City Campus academic advisors for 1-on-1 programme &amp; scholarship guidance.</p>
+            <a href="tel:+918067178000" class="pill pill-ghost-light">CALL NOW</a>
+          </div>
+
+          <!-- Key Dates -->
+          <div class="portal-dates">
+            <h2>Key Dates</h2>
+            <div class="portal-dates-table-wrap">
+              <table class="portal-dates-table">
+                <caption class="visually-hidden">2027&ndash;2028 Intake Dates (Global City Campus)</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Admission Stage</th>
+                    <th scope="col">Schedule</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Application Window</td>
+                    <td>Open Now</td>
+                  </tr>
+                  <tr>
+                    <td>Counselling &amp; Entrance Assessment</td>
+                    <td>May 2027 (Rolling Slots)</td>
+                  </tr>
+                  <tr>
+                    <td>Merit Scholarship Review</td>
+                    <td>Within 7 Days of Assessment</td>
+                  </tr>
+                  <tr>
+                    <td>Final Admission Offer</td>
+                    <td>May&ndash;June 2027</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Step 2: Application Fee -->
+        <section class="portal-card" data-portal-panel="2" aria-labelledby="portal-fee-title" hidden>
+          <div class="portal-step-head">
+            <h2 id="portal-fee-title" tabindex="-1">2. Application Fee</h2>
+            <p>Complete the application processing fee to proceed with your student profile and entrance assessment slot
+              selection.</p>
+          </div>
+
+          <div class="portal-fee-box">
+            <div>
+              <h3>S-VYASA Application Processing Fee</h3>
+              <p>Includes Merit Scholarship evaluation &amp; entrance test access</p>
+            </div>
+            <strong id="portal-fee-amount" class="portal-fee-amount">&#8377;1,000</strong>
+          </div>
+
+          <form id="portal-fee-form" class="portal-details-form" novalidate>
+            <div class="form-field">
+              <label for="portal-waiver-code" class="form-label">Have an Offer / Fee Waiver Code? (Optional)</label>
+              <div class="portal-waiver-row">
+                <input id="portal-waiver-code" name="waiverCode" type="text" class="field portal-field portal-waiver-input"
+                  value="SVYASA50" placeholder="ENTER OFFER CODE (E.G. SVYASA50)" autocorrect="off"
+                  autocapitalize="characters" spellcheck="false" enterkeyhint="done">
+                <button type="button" id="portal-apply-waiver" class="pill pill-indigo portal-apply-waiver-btn">
+                  APPLY
+                </button>
+              </div>
+              <p id="portal-waiver-status" class="portal-save-msg" role="status" aria-live="polite" hidden></p>
+            </div>
+
+            <div class="portal-save-row">
+              <button type="submit" class="pill pill-orange">
+                COMPLETE PAYMENT &amp; PROCEED <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Step 3: Student Profile -->
+        <section class="portal-card" data-portal-panel="3" aria-labelledby="portal-profile-title" hidden>
+          <div class="portal-step-head">
+            <h2 id="portal-profile-title" tabindex="-1">3. Student Profile</h2>
+            <p>Complete your personal, parent/guardian and academic details to proceed with your Global City Campus
+              application.</p>
+          </div>
+
+          <form id="portal-profile-form" class="portal-details-form" novalidate>
+            <!-- Personal Details -->
+            <fieldset class="portal-subcard">
+              <legend class="portal-subcard-title">PERSONAL DETAILS</legend>
+              <div class="portal-two-col">
+                <div class="form-field">
+                  <label for="profile-name" class="form-label">Full Name <span aria-hidden="true">*</span></label>
+                  <input id="profile-name" name="profileName" type="text" class="field portal-field"
+                    value="Aarav Kumar Sharma" placeholder="Full Name" autocomplete="name" enterkeyhint="next">
+                </div>
+                <div class="form-field">
+                  <label for="profile-dob" class="form-label">Date of Birth <span aria-hidden="true">*</span></label>
+                  <input id="profile-dob" name="dob" type="date" class="field portal-field" value="2008-05-14"
+                    autocomplete="bday">
+                </div>
+              </div>
+
+              <div class="portal-name-row">
+                <div class="form-field">
+                  <label for="profile-gender" class="form-label">Gender <span aria-hidden="true">*</span></label>
+                  <select id="profile-gender" name="gender" class="field portal-field" autocomplete="sex">
+                    <option value="">Select gender</option>
+                    <option value="Male" selected>Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                    <option value="Prefer not to say">Prefer not to say</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="profile-blood" class="form-label">Blood Group</label>
+                  <select id="profile-blood" class="field portal-field">
+                    <option value="">Select blood group</option>
+                    <option value="A+">A+</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B-">B-</option>
+                    <option value="O+" selected>O+</option>
+                    <option value="O-">O-</option>
+                    <option value="AB+">AB+</option>
+                    <option value="AB-">AB-</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="profile-nationality" class="form-label">Nationality <span
+                      aria-hidden="true">*</span></label>
+                  <input id="profile-nationality" type="text" class="field portal-field" value="Indian">
+                </div>
+              </div>
+
+              <div class="portal-two-col">
+                <div class="form-field">
+                  <label for="profile-mother-tongue" class="form-label">Mother Tongue</label>
+                  <input id="profile-mother-tongue" type="text" class="field portal-field" value="Kannada"
+                    placeholder="e.g. Kannada / Hindi / English / Tamil">
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Parent / Guardian & Identity Details -->
+            <fieldset class="portal-subcard">
+              <legend class="portal-subcard-title">PARENT / GUARDIAN &amp; IDENTITY DETAILS</legend>
+              <div class="portal-two-col">
+                <div class="form-field">
+                  <label for="profile-parent-mobile" class="form-label">Parent / Guardian Mobile Number <span
+                      aria-hidden="true">*</span></label>
+                  <input id="profile-parent-mobile" type="tel" inputmode="numeric" maxlength="10"
+                    class="field portal-field" value="9876543211" placeholder="10-digit mobile">
+                </div>
+                <div class="form-field">
+                  <label for="profile-aadhaar" class="form-label">Aadhaar Number</label>
+                  <input id="profile-aadhaar" type="text" inputmode="numeric" maxlength="12"
+                    class="field portal-field" value="123456789012" placeholder="12-digit Aadhaar number">
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Academic Background -->
+            <fieldset class="portal-subcard">
+              <legend class="portal-subcard-title">ACADEMIC BACKGROUND</legend>
+              <div class="portal-two-col">
+                <div class="form-field">
+                  <label for="profile-applying-for" class="form-label">Programme Applying For <span
+                      aria-hidden="true">*</span></label>
+                  <select id="profile-applying-for" class="field portal-field">
+                    <option value="">Select level</option>
+                    <option value="Undergraduate (UG)" selected>Undergraduate (UG)</option>
+                    <option value="Postgraduate (PG)">Postgraduate (PG)</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="profile-passing-year" class="form-label">Year of Passing <span
+                      aria-hidden="true">*</span></label>
+                  <select id="profile-passing-year" class="field portal-field">
+                    <option value="">Select year</option>
+                    <option value="2027">2027</option>
+                    <option value="2026" selected>2026</option>
+                    <option value="2025">2025</option>
+                    <option value="2024">2024</option>
+                    <option value="Earlier">Earlier</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="portal-two-col">
+                <div class="form-field">
+                  <label for="profile-board" class="form-label">Qualifying Board / University <span
+                      aria-hidden="true">*</span></label>
+                  <input id="profile-board" type="text" class="field portal-field" value="CBSE"
+                    placeholder="e.g. CBSE / ICSE / State Board">
+                </div>
+                <div class="form-field">
+                  <label for="profile-score" class="form-label">Aggregate Percentage / CGPA <span
+                      aria-hidden="true">*</span></label>
+                  <input id="profile-score" type="text" class="field portal-field" value="92%" placeholder="e.g. 88%">
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="portal-save-row">
+              <button type="submit" class="pill pill-indigo">
+                SAVE PROFILE &amp; PROCEED <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Step 4: Exam Slot Selection -->
+        <section class="portal-card" data-portal-panel="4" aria-labelledby="portal-slot-title" hidden>
+          <div class="portal-step-head">
+            <h2 id="portal-slot-title" tabindex="-1">4. Exam Slot Selection</h2>
+            <p>Choose your preferred entrance / counselling slot at Global City Campus.</p>
+          </div>
+
+          <form id="portal-slot-form" class="portal-details-form" novalidate>
+            <div class="form-field">
+              <label for="portal-exam-slot" class="form-label">Select Assessment Slot</label>
+              <select id="portal-exam-slot" class="field portal-field">
+                <option value="15 May 2027 · 10:00 AM IST (Online Proctored)">15 May 2027 &middot; 10:00 AM IST (Online
+                  Proctored)</option>
+                <option value="17 May 2027 · 02:00 PM IST (Online Proctored)">17 May 2027 &middot; 02:00 PM IST (Online
+                  Proctored)</option>
+                <option value="22 May 2027 · 10:00 AM IST (Global City Campus)">22 May 2027 &middot; 10:00 AM IST
+                  (Global City Campus)</option>
+                <option value="24 May 2027 · 11:00 AM IST (Online Proctored)">24 May 2027 &middot; 11:00 AM IST (Online
+                  Proctored)</option>
+              </select>
+            </div>
+
+            <div class="portal-save-row">
+              <button type="submit" class="pill pill-indigo">
+                SCHEDULE SLOT &amp; PROCEED <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Step 5: Merit Summary -->
+        <section class="portal-card" data-portal-panel="5" aria-labelledby="portal-merit-title" hidden>
+          <div class="portal-step-head">
+            <h2 id="portal-merit-title" tabindex="-1">5. Merit Summary</h2>
+          </div>
+
+          <div class="portal-merit-box">
+            <h3>Provisional Merit Track: Eligible for Scholarship Review</h3>
+            <p>25%&ndash;50% merit tuition fee waivers are awarded based on Class 12 / entrance assessment scores.</p>
+          </div>
+
+          <div class="portal-save-row portal-save-row--top">
+            <button type="button" id="portal-merit-next" class="pill pill-indigo">
+              PROCEED TO EXAMINATION <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 6: Examination -->
+        <section class="portal-card" data-portal-panel="6" aria-labelledby="portal-exam-title" hidden>
+          <div class="portal-step-head">
+            <h2 id="portal-exam-title" tabindex="-1">6. Examination</h2>
+            <p>Your assessment slot is scheduled. Once completed, proceed to final admission confirmation.</p>
+            <p id="portal-scheduled-slot-note" class="portal-selected-meta" hidden></p>
+          </div>
+
+          <div class="portal-save-row">
+            <button type="button" id="portal-exam-complete" class="pill pill-indigo">
+              CONFIRM EXAM COMPLETION <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 7: Admission Confirmation -->
+        <section class="portal-card portal-admission-card" data-portal-panel="7" aria-labelledby="portal-admission-title"
+          hidden>
+          <div class="portal-admission-check" aria-hidden="true">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <h2 id="portal-admission-title" tabindex="-1">7. Admission Confirmation</h2>
+          <p>Your admission journey is almost complete. Confirm your seat at <strong>S-VYASA Global City Campus,
+              Bengaluru</strong>.</p>
+          <button type="button" id="portal-confirm-admission" class="pill pill-orange">
+            CONFIRM MY ADMISSION
+          </button>
+          <p id="portal-admission-confirmed-msg" class="portal-save-msg" role="status" aria-live="polite" hidden></p>
+        </section>
+      </div>
+
+      <!-- Right Summary Rail -->
+      <aside class="portal-summary" aria-label="Admissions summary">
+        <div class="portal-card portal-summary-card">
+          <h2>S-VYASA Global City Campus Admissions (2027&ndash;2028)</h2>
+          <p class="portal-summary-label">Most important information</p>
+
+          <div class="portal-info-trio">
+            <div class="portal-mini-stat">
+              <span>Intake</span>
+              <strong>2027&ndash;2028</strong>
+            </div>
+            <div class="portal-mini-stat">
+              <span>Campus</span>
+              <strong>Global City</strong>
+            </div>
+            <div class="portal-mini-stat">
+              <span>Test Mode</span>
+              <strong>Online / GCC</strong>
+            </div>
+          </div>
+
+          <p class="portal-summary-label">Campus &amp; Programme Highlights</p>
+          <div class="portal-highlights-grid">
+            <div class="portal-hl-card">
+              <h3>Highest Salary Package <span>&#8377;15 LPA</span></h3>
+              <p>Strong placement record across AI, Data Science &amp; Tech roles.</p>
+            </div>
+            <div class="portal-hl-card">
+              <h3>Industry Certifications</h3>
+              <p>Integrated tracks with IBM, TCS iON &amp; Six Phrase.</p>
+            </div>
+            <div class="portal-hl-card">
+              <h3>Inside a Live Tech Park</h3>
+              <p>Study at Sattva Global City, Mysore Road, Bengaluru.</p>
+            </div>
+            <div class="portal-hl-card">
+              <h3>NAAC A+ Accredited</h3>
+              <p>Recognised Deemed-to-be University for academic excellence.</p>
+            </div>
+            <div class="portal-hl-card" id="portal-labs-card">
+              <h3>AI, Robotics &amp; IoT Labs</h3>
+              <p>Hands-on Innovation Hub, annual Hackathons &amp; Tech Talks.</p>
+            </div>
+            <div class="portal-hl-card">
+              <h3>Merit Scholarships</h3>
+              <p>25%&ndash;50% fee waivers based on eligibility &amp; scores.</p>
+            </div>
+          </div>
+
+          <p class="portal-summary-label" id="portal-hiring-partners">Companies hiring from us</p>
+          <div class="portal-partners-grid">
+            <span>Google</span>
+            <span>Amazon</span>
+            <span>Infosys</span>
+            <span>NVIDIA</span>
+            <span>Capgemini</span>
+            <span>BOSCH</span>
+            <span>Razorpay</span>
+            <span>LTIMindtree</span>
+          </div>
+
+          <p class="portal-summary-label">Student Support &amp; Outcomes</p>
+          <div class="portal-outcomes-grid">
+            <div class="portal-hl-card">
+              <h3>Dedicated 1-on-1 Mentoring</h3>
+              <p>Personalised guidance from admission counselling to campus placement.</p>
+            </div>
+            <div class="portal-hl-card">
+              <h3>Live Industry Exposure</h3>
+              <p>Internships, corporate workshops, and real-world projects integrated into your degree.</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+
+</html>

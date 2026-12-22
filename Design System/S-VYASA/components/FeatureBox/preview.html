@@ -1,0 +1,14 @@
+<!-- @dsCard group="Cards" height=200 subtitle="Why S-VYASA box — PNG spot icon + label, orange glow" -->
+<div id="root"></div>
+<script>
+(function () {
+  var h = React.createElement;
+  var DS = window.SVYASADesignSystem_80490c;
+  var F = DS.FeatureBox;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h('div', {style: {display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 16, background: 'var(--color-three)', padding: 16}},
+      h(F, {icon: '/_blob/a1e5a9a01a544ed8134521455bfc5fe1', label: 'Holistic Education'}),
+      h(F, {icon: '/_blob/bf8141f8c77856b2e3b22ca2aae0054e', label: 'Global Exposure', raised: true}),
+      h(F, {icon: '/_blob/b88649ba371f3b812caf72b3f34e325b', label: 'Research Driven'})));
+})();
+</script>

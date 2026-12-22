@@ -1,0 +1,14 @@
+<!-- @dsCard group="Typography" height=140 subtitle="Counting proof-point stats" -->
+<div id="root"></div>
+<script>
+(function () {
+  var h = React.createElement;
+  var DS = window.SVYASADesignSystem_80490c;
+  var S = DS.StatBox;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h('div', {style: {display: 'flex', padding: '20px 24px'}},
+      h(S, {value: 120, label: 'Degree Programs'}),
+      h(S, {value: 43, label: 'Years Of Excellency'}),
+      h(S, {value: 10, suffix: 'k', label: 'Graduates', divider: false})));
+})();
+</script>

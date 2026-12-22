@@ -1,0 +1,248 @@
+# Webpage Design Specification & Content Document
+**Project:** S-VYASA Global City Campus — Career & Placement Landing Page  
+**Target Audience:** Prospective students, current students, recruiters, and corporate partners  
+**Goal:** Convert incoming visitors into program applicants and facilitate recruitment connections by highlighting career-readiness, industry integration, and placement outcomes.
+
+---
+
+## 1. Page Structure & Component Hierarchy
+
+```
+├── 1.0 Global Navigation Header
+│   ├── Logo: S-VYASA Deemed-to-be University (Global City Campus)
+│   ├── Navigation Links: Programs, Career Ecosystem, Placements, Partners, Contact
+│   └── CTAs: [Apply Now], [Placement Cell]
+│
+├── 2.0 Hero Section (Above the Fold)
+│   ├── Badge / Tagline: "FROM LEARNING TO LAUNCH"
+│   ├── Headline: "Building Skills. Creating Opportunities. Shaping Careers."
+│   ├── Subheadline / Intro Paragraph
+│   └── Primary & Secondary CTAs
+│
+├── 3.0 Core Pillars: "Your Career. Prepared for What's Next."
+│   ├── Section Intro: "More Than Placement. A Career-Ready Experience."
+│   └── 4-Column Feature Grid (Career Prep, Industry Exposure, Internships, Recruitment)
+│
+├── 4.0 The S-VYASA Career Advantage (4-Step Process Flow / Stepper)
+│   ├── Step 01: Pre-Placement Preparation
+│   ├── Step 02: Industry Connect
+│   ├── Step 03: Selection Process
+│   └── Step 04: Placement Support
+│
+├── 5.0 Campus & Ecosystem Showcase
+│   ├── Feature A: Industry Connect (Sattva Global City Tech Ecosystem)
+│   └── Feature B: Internships & Practical Immersion
+│
+├── 6.0 5-Pillar Value Framework: "Careers That Begin With Confidence"
+│   └── Numbered Grid / Accordion / Interactive Cards (01 Skills → 05 Opportunity)
+│
+├── 7.0 Placement Highlights & Impact Metrics
+│   └── Stat Cards (MCA & MBA Placement Highlights, CTCs, Stipends)
+│
+├── 8.0 Hiring Partners & Industry Network
+│   ├── Section Intro
+│   └── Logo Ticker / Grid of Partner Companies
+│
+└── 9.0 Bottom Call-to-Action (CTA Banner) & Footer
+    ├── Headline: "YOUR NEXT STEP STARTS HERE"
+    ├── Value Proposition Punchline
+    └── Action Buttons: [Explore Programmes], [Apply Now], [Talk to Us]
+```
+
+---
+
+## 2. Section-by-Section Content & UI Guidelines
+
+### Section 1: Hero Banner
+- **Eyebrow Text / Kicker:** `FROM LEARNING TO LAUNCH`
+- **Main Heading (H1):** `Building Skills. Creating Opportunities. Shaping Careers.`
+- **Body Copy:**
+  > At S-VYASA Deemed-to-be University, education extends beyond the classroom — into experiences that shape perspective, capability and ambition.
+  >
+  > Our Career & Placement Department helps students translate knowledge into professional readiness through meaningful industry exposure, internships, career development and personalised guidance.
+  >
+  > At the Global City Campus, students learn within an environment that brings together academic excellence, industry engagement and real-world experience — preparing them to step into the professional world with confidence, competence and purpose.
+- **CTAs:**
+  - `[Primary Button]` Explore Career Opportunities →
+  - `[Secondary Button / Outline]` Connect with the Placement Cell →
+
+---
+
+### Section 2: Core Value Pillars (4-Card Grid)
+- **Eyebrow / Header:** `YOUR CAREER. PREPARED FOR WHAT’S NEXT.`
+- **Subheading (H2):** `More Than Placement. A Career-Ready Experience.`
+- **Context Paragraph:**
+  > A degree marks the beginning. A meaningful career is shaped by the skills you build, the experiences you embrace, the connections you create and the confidence you carry forward.
+  > 
+  > At S-VYASA, the Training & Placement Cell helps students turn this foundation into professional opportunity — with career preparation, industry exposure, internships and recruitment support opening pathways across technology, business, healthcare, wellness, research and entrepreneurship.
+
+- **Grid Cards:**
+  1. **Career Preparation**
+     - *Description:* Build the skills, confidence and professional readiness required to navigate today’s competitive workplace.
+  2. **Industry Exposure**
+     - *Description:* Engage with industry professionals, organisations and real-world projects to understand how your learning translates into practice.
+  3. **Internship Opportunities**
+     - *Description:* Gain valuable workplace experience and develop a deeper understanding of professional environments.
+  4. **Recruitment Support**
+     - *Description:* Receive structured support through applications, shortlisting, aptitude assessments, interviews and recruitment processes.
+
+---
+
+### Section 3: The S-VYASA Career Advantage (4-Step Road Map)
+- **Section Heading (H2):** `THE S-VYASA CAREER ADVANTAGE`
+- **Section Subtitle:** `A Structured Approach to Career Readiness`
+
+```
+┌───────────────────────────┐     ┌───────────────────────────┐
+│ STEP 01                   │     │ STEP 02                   │
+│ Pre-Placement Preparation │ ──► │ Industry Connect          │
+└───────────────────────────┘     └───────────────────────────┘
+              │                                 │
+              ▼                                 ▼
+┌───────────────────────────┐     ┌───────────────────────────┐
+│ STEP 03                   │     │ STEP 04                   │
+│ Selection Process         │ ──► │ Placement Support         │
+└───────────────────────────┘     └───────────────────────────┘
+```
+
+#### Step Details:
+* **STEP 01: PRE-PLACEMENT PREPARATION**
+  * *Subtitle:* Prepare before you enter the selection process.
+  * *Key Modules:*
+    * Resume Building
+    * Soft-Skills Development
+    * Communication Skills
+    * Mock Interviews
+    * Confidence Building
+    * Professional Readiness
+
+* **STEP 02: INDUSTRY CONNECT**
+  * *Subtitle:* Bring the professional world closer to the classroom.
+  * *Key Modules:*
+    * Industry Sessions
+    * Expert Interactions
+    * Recruiter Outreach
+    * Industry Projects
+    * Career Exposure
+    * Networking Opportunities
+
+* **STEP 03: SELECTION PROCESS**
+  * *Subtitle:* Turn preparation into opportunity.
+  * *Context:* Depending on the organisation and role, students may participate in:
+    * Aptitude Assessments
+    * Group Discussions
+    * Technical Assessments
+    * Personal Interviews
+    * HR Interviews
+    * Role-Specific Selection Processes
+
+* **STEP 04: PLACEMENT SUPPORT**
+  * *Subtitle:* Move from selection to your professional beginning.
+  * *Key Modules:*
+    * Offer & Selection Support
+    * Onboarding Guidance
+    * Career Guidance
+    * Alumni Network
+    * Continued Professional Connections
+
+---
+
+### Section 4: Deep Dive Feature Blocks (Two-Column Layouts)
+
+#### Feature Block 1: Industry Connect & Location Advantage
+- **Eyebrow:** `INDUSTRY CONNECT`
+- **Heading (H3):** `From Campus Conversations to Career Connections.`
+- **Content:**
+  > The professional landscape is evolving faster than ever. Preparing for it requires more than academic knowledge — it calls for industry awareness, practical experience and the ability to adapt to what lies ahead.
+  >
+  > Located within **Sattva Global City**, the S-VYASA Global City Campus places students within a vibrant technology and business ecosystem, creating opportunities to engage with industry perspectives, emerging practices and real-world challenges.
+  >
+  > Through industry interactions, expert sessions, workshops, projects, internships and professional engagements, students gain meaningful exposure to the world they aspire to enter.
+- **Key Takeaway / Highlight Banner:**  
+  *“Learn from industry. Engage with possibility. Grow with purpose.”*
+
+#### Feature Block 2: Internships
+- **Eyebrow:** `INTERNSHIPS`
+- **Heading (H3):** `Experience the Workplace Before You Enter It.`
+- **Content:**
+  > An internship is where knowledge begins to take shape in the real world. It gives students the opportunity to step beyond the classroom, work on meaningful assignments, understand professional expectations and develop capabilities that matter in the workplace.
+  >
+  > At S-VYASA, practical learning and industry exposure are woven into the student experience, with internship opportunities aligned to the requirements of each discipline and career pathway.
+
+---
+
+### Section 5: The 5-Pillar Edge Framework
+- **Heading (H2):** `CAREERS THAT BEGIN WITH CONFIDENCE.`
+- **Subheading:** `Build Your Edge Before You Enter the Workplace.`
+- **Introductory Note:** A successful career begins long before the first interview. At S-VYASA, students are encouraged to build the capabilities, experiences, connections and confidence that shape a future-ready professional.
+
+| # | Pillar | Focus | Details |
+|---|---|---|---|
+| **01** | **SKILLS** | *Turn Knowledge Into Capability* | Develop technical, professional and transferable skills through experiential learning, projects, workshops and industry-oriented experiences. |
+| **02** | **EXPERIENCE** | *Learn Beyond the Classroom* | Gain meaningful exposure through internships, projects and real-world applications — transforming academic knowledge into practical capability. |
+| **03** | **CONNECTIONS** | *Connect With the World of Work* | Engage with industry professionals, experts and recruiters to gain perspectives on workplace expectations, emerging opportunities and evolving career landscapes. |
+| **04** | **CONFIDENCE** | *Step Forward With Confidence* | Strengthen communication, critical thinking, collaboration, presentation and interview skills — equipping you to articulate your potential with confidence. |
+| **05** | **OPPORTUNITY** | *Turn Readiness Into Possibility* | With structured career preparation, industry engagement and placement support, students are equipped to recognise opportunities and take purposeful steps towards their professional future. |
+
+---
+
+### Section 6: Placement Highlights (Metrics & Proof Points)
+- **Heading (H2):** `PLACEMENT HIGHLIGHTS`
+- **Subheading:** `Where Preparation Meets Opportunity.`
+
+#### Highlight Cards:
+1. **MCA | Global City Campus**
+   - **Placements:** 5 Students Placed
+   - **Role & Company:** Web Developer | Arshith Group
+   - **Package Details:** ₹4.25 LPA CTC + ₹10,000 Monthly Stipend
+2. **MBA | Global City Campus**
+   - **Placements:** 9 Students Placed
+   - **Package Highlights:** Up to ₹15 LPA
+   - *(Extensible for additional dynamic recruiter & batch records)*
+
+---
+
+### Section 7: Hiring Partners & Industry Network
+- **Heading (H2):** `OUR HIRING PARTNERS`
+- **Subheading:** `Connecting Talent with Opportunity.`
+- **Body Copy:**
+  > Strong careers are built through strong industry connections.  
+  > At S-VYASA, meaningful engagement with organisations and recruiters gives students valuable exposure to industry expectations, professional environments and emerging career opportunities.  
+  > 
+  > Our hiring network spans diverse sectors and career domains, connecting capable, future-ready talent with organisations seeking the next generation of professionals.
+- **UI Element:** Infinite Logo Marquee / Multi-column Grid
+  - `[Partner Logo 1]` · `[Partner Logo 2]` · `[Partner Logo 3]` · `[Partner Logo 4]` · `[Partner Logo 5]` · `[Partner Logo 6]`
+
+---
+
+### Section 8: Final Call To Action (High-Impact Banner)
+- **Heading (H2):** `YOUR NEXT STEP STARTS HERE`
+- **Subheading:** `Don't Just Earn a Degree. Build a Career That Moves Forward.`
+- **Motto / Bullet Points:**
+  - Learn with purpose.
+  - Build with experience.
+  - Connect with opportunity.
+  - *Start Your Journey at S-VYASA*
+- **Action Buttons (3-Button Action Cluster):**
+  1. `[Primary / Accent Button]` **Explore Programmes →**
+  2. `[Solid Button]` **Apply Now →**
+  3. `[Secondary / Ghost Button]` **Talk to Us →**
+
+---
+
+## 3. UI/UX Design System Recommendations for Frontend Implementation
+
+### Color Palette Suggestion
+- **Primary Brand Color:** Deep Academic Navy (`#0A2540` or `#1A365D`)
+- **Accent / Energy Color:** Vibrant Gold / Ochre (`#D97706` / `#EAB308` or `#FF6B35`)
+- **Backgrounds:** Clean White (`#FFFFFF`) alternating with Warm Off-White / Light Slate (`#F8FAFC`)
+- **Text:** Slate Dark (`#0F172A`) for headings, Charcoal (`#334155`) for readable body text
+
+### Typography
+- **Headings:** Modern Sans-Serif or Editorial Serif (e.g., `Plus Jakarta Sans`, `Inter`, or `Outfit`)
+- **Body Text:** Clean, accessible font with 1.6 line height (e.g., `Inter` or `Geist`)
+
+### Interactive Elements
+- **Stepper:** Interactive desktop timeline / numbered cards with progress indicator.
+- **Card Hover Effects:** Subtle elevation lift (`translate-y-[-4px]`) and soft border glow.
+- **Partner Carousel:** Smooth infinite marquee animation.

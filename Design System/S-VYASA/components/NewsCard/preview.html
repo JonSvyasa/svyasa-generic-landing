@@ -1,0 +1,13 @@
+<!-- @dsCard group="Cards" height=330 subtitle="News & Events item on the near-black section" -->
+<div id="root"></div>
+<script>
+(function () {
+  var h = React.createElement;
+  var DS = window.SVYASADesignSystem_80490c;
+  var N = DS.NewsCard;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h('div', {style: {display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16, background: 'var(--color-black)', padding: 16}},
+      h(N, {image: '/_blob/66cf2724fd1e958e3c0d2d7e35787a97', date: '21 Jun 2026'}, 'International Day of Yoga at Prashanti Kutiram'),
+      h(N, {image: '/_blob/6d527129a7cbbdea9ed221d72b0d8fed', date: '08 Jul 2026'}, 'Admissions open for UG & PG programs 2026')));
+})();
+</script>

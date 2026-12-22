@@ -1,0 +1,220 @@
+# Webpage Design Specification & Content Document
+
+**Project:** S-VYASA University for Advanced Studies — Centre for Holistic Career Advancement (CHCA) Landing Page  
+**Target Audience:** Prospective students, current students, corporate recruiters, and industry partners  
+**Core Value Proposition:** Bridging traditional yogic wisdom with contemporary scientific education to produce mindful, industry-ready, and globally competent leaders.
+
+---
+
+## 1. Page Architecture & Component Structure
+
+```
+├── 1.0 Global Navigation
+│   ├── Logo: S-VYASA University for Advanced Studies | CHCA
+│   ├── Navigation Links: About CHCA, Philosophy, Training Programs, Internships, Placement Process, Recruiters
+│   └── Action CTAs: [Explore Placements] [Partner With CHCA]
+│
+├── 2.0 Hero Section (Above the Fold)
+│   ├── Eyebrow Tag: "Training & Placement Cell, Reimagined"
+│   ├── H1 Headline: "Centre for Holistic Career Advancement (CHCA)"
+│   ├── Tagline & Supporting Copy
+│   └── Dual CTAs (Students vs. Corporate)
+│
+├── 3.0 Brand Philosophy & Reimagined Identity
+│   ├── Core Philosophy: Where Ancient Wisdom Meets Career Excellence
+│   └── 4-Pillar Grid: Why "Centre for Holistic Career Advancement"?
+│       ├── 01. Emphasis on Holistic Development
+│       ├── 02. Integration of Yogic Principles
+│       ├── 03. Alignment with Global Standards
+│       └── 04. Commitment to Continuous Learning
+│
+├── 4.0 Discipline-Specific Training Ecosystem
+│   ├── Section Intro & About CHCA (Est. 2024)
+│   └── 4 Core Disciplines Showcase:
+│       ├── Engineering & Technology (Advanced Labs, AI, Cybersecurity)
+│       ├── Management & Computer Science (HETIC Paris, Google, Salesforce)
+│       ├── Clinical Psychology (Cadabams Hospitals Collaboration)
+│       └── Yogic Sciences (Integrative Healthcare & Lifestyle Disorders)
+│
+├── 5.0 Four-Quadrant Skill Journey (Curriculum Training)
+│   ├── Soft Skills & Communication
+│   ├── Aptitude & Reasoning
+│   ├── Technical Skills & Domain Labs
+│   └── Personality Development & Clinics
+│
+├── 6.0 Strategic Collaborations & Internships
+│   ├── Industry Partnerships Matrix (Tech, Management, Healthcare)
+│   └── Domain-Specific Internship Programs
+│
+├── 7.0 The 5-Step Placement Journey (Linear Process Flow)
+│   └── Step 1: Pre-Placement Talks ➔ Step 2: Registration ➔ Step 3: Assessments ➔ Step 4: Interviews ➔ Step 5: Offer & Onboarding
+│
+├── 8.0 Comprehensive Placement Cell Offerings
+│   └── 6 Feature Service Cards (Resumes, Mock Interviews, Aptitude Prep, Industry Connect, Internships, Counselling)
+│
+├── 9.0 Campus Life & Beyond-Classroom Edge (Student Clubs)
+│   └── 4 Value Drivers (Leadership, Networking, Well-Rounded Growth, Stronger Placements)
+│
+└── 10.0 Closing Dual-Persona CTA & Footer
+    ├── Headline & Supporting Line
+    ├── Persona CTAs: For Students vs. For Recruiters & Partners
+    └── Global Footer & Legal
+```
+
+---
+
+## 2. Detailed Page Content & Copywriting Hierarchy
+
+### Section 1: Hero Banner
+- **Eyebrow / Badge:** `Training & Placement Cell, Reimagined`
+- **Main Heading (H1):** `Centre for Holistic Career Advancement (CHCA)`
+- **Tagline (H2/H3):** `Nurturing Holistic Education. Enabling Career Excellence.`
+- **Supporting Subtext:**
+  > Your companion for career readiness, professional growth & lifelong success — building your bridge from campus to career.
+- **Action Buttons:**
+  - `[Primary Button]` **Explore the Placement Process**
+  - `[Secondary / Ghost Button]` **Partner With CHCA**
+
+---
+
+### Section 2: Our Philosophy — Where Ancient Wisdom Meets Career Excellence
+- **Section Heading (H2):** `Our Philosophy — Where Ancient Wisdom Meets Career Excellence`
+- **Narrative Intro:**
+  > At S-VYASA University for Advanced Studies, our educational philosophy is deeply rooted in the harmonious integration of ancient yogic wisdom with contemporary scientific knowledge.
+  >
+  > This unique approach not only imparts academic excellence but also fosters the holistic development of our students — encompassing the mind, body, and spirit.
+  >
+  > In alignment with this ethos, we have reimagined our traditional Training & Placement Cell, renaming it the **Centre for Holistic Career Advancement (CHCA)**. This transformation reflects our commitment to nurturing well-rounded professionals who are not only industry-ready but also embody the values and principles espoused by Swami Vivekananda.
+
+#### 4-Pillar Grid: Why "Centre for Holistic Career Advancement"?
+1. **Emphasis on Holistic Development**
+   - *Detail:* The term "Holistic" underscores our dedication to the comprehensive growth of our students. Beyond academic prowess, we prioritize the cultivation of ethical values, emotional intelligence, and physical well-being, ensuring our graduates are equipped to navigate the complexities of the modern world with resilience and integrity.
+2. **Integration of Yogic Principles**
+   - *Detail:* Drawing inspiration from our foundational principles, the CHCA integrates yogic practices and philosophies into career development. This fusion ensures that our students approach their professional journeys with mindfulness, balance, and a sense of purpose.
+3. **Alignment with Global Standards**
+   - *Detail:* In today's interconnected world, it's imperative that our students are prepared to meet global challenges. The CHCA facilitates international collaborations, internships, and exposure, ensuring our graduates are globally competent and culturally sensitive.
+4. **Commitment to Continuous Learning**
+   - *Detail:* Recognizing that learning is a lifelong journey, the CHCA offers resources and programs that encourage continuous personal and professional development, enabling our alumni to adapt and thrive in ever-evolving industries.
+- **Summary Callout:**
+  > *By renaming our Training & Placement Cell to the Centre for Holistic Career Advancement, we reaffirm our dedication to producing graduates who are not only skilled professionals but also compassionate leaders, ready to make meaningful contributions to society.*
+
+---
+
+### Section 3: About CHCA & Discipline-Specific Training Programs
+- **Section Heading (H2):** `About CHCA`
+- **Context:**
+  > At S-VYASA University for Advanced Studies, the Centre for Holistic Career Advancement (CHCA) is dedicated to bridging the gap between academic learning and professional success. Established in **2024**, CHCA embodies the university's mission of integrating traditional yogic wisdom with modern scientific education, ensuring students are well-equipped for the evolving global workforce.
+
+#### Comprehensive Training Initiatives by Stream
+- **Engineering & Technology:** Students engage in hands-on experiences through advanced computing labs, cybersecurity workshops, and AI-driven projects. The curriculum emphasizes real-world applications, fostering innovation and problem-solving skills.
+- **Management & Computer Science:** Programs integrate global certifications from prestigious institutions like the **HETIC School of Digital Leadership, Paris**, and industry-recognized platforms such as **Google** and **Salesforce**, ensuring mastery in contemporary business and tech landscapes.
+- **Clinical Psychology:** Through partnerships with renowned institutions like **Cadabams Hospitals**, students receive supervised training in diagnostic assessments, therapy techniques, and crisis interventions, preparing them for diverse mental health settings.
+- **Yogic Sciences:** The curriculum combines modern medical systems with traditional healing sciences, offering students hands-on training in managing lifestyle disorders and promoting holistic health.
+
+---
+
+### Section 4: Training Programs Through Your Journey
+- **Section Heading (H2):** `Training Programs Through Your Journey`
+- **Section Subtitle:** `A blend of technical depth and professional polish, built into the curriculum.`
+
+| Area / Module | Core Focus & Topics Covered |
+|---|---|
+| **Soft Skills & Communication** | Presentation skills, executive email etiquette, and professional workplace communication. |
+| **Aptitude & Reasoning** | Quantitative ability, logical reasoning, and structured verbal practice sessions. |
+| **Technical Skills** | Programming, modern software tools, and domain-specific lab practice aligned with industry needs. |
+| **Personality Development** | Confidence building, group discussion (GD) simulations, and personalized mock interview clinics. |
+
+---
+
+### Section 5: Strategic Collaborations & Internship Opportunities
+- **Section Heading (H2):** `Strategic Industry Collaborations & Internships`
+
+#### Industry Partnerships
+- **Technology & Management:** Collaborations with tech giants and multinational corporations facilitate internships, live projects, and mentorship programs, keeping students ahead of market trends.
+- **Healthcare & Psychology:** Alliances with premier healthcare institutions offer students clinical rotations, research projects, and community outreach opportunities.
+
+#### Experiential Learning & Internships
+- **Engineering, Management & Commerce:** Specialized internships in software development, data analytics, cybersecurity, marketing, HR, finance, and business analytics.
+- **Clinical Psychology:** Hands-on clinical internships at Cadabams Hospitals focused on patient care, therapeutic interventions, and clinical mental health assessments.
+- **Yogic Sciences:** Integrative healthcare internships applying therapeutic yogic practices to promote holistic community health.
+
+---
+
+### Section 6: How the Placement Process Works (5-Step Stepper)
+- **Section Heading (H2):** `How the Placement Process Works`
+- **Section Subtitle:** `A structured, step-by-step journey run by the Training & Placement Cell.`
+
+```
+┌────────────────────────────────┐
+│ STEP 01: Pre-Placement Talks   │ ➔ Companies introduce roles, culture & expectations.
+├────────────────────────────────┤
+│ STEP 02: Registration          │ ➔ Students register per criteria set by recruiters.
+├────────────────────────────────┤
+│ STEP 03: Aptitude & Tech Test  │ ➔ Online assessments shortlist top candidates.
+├────────────────────────────────┤
+│ STEP 04: Interviews (Tech + HR)│ ➔ Multi-round panel evaluations for skill & cultural fit.
+├────────────────────────────────┤
+│ STEP 05: Offer & Onboarding    │ ➔ Issuing offer letters and pre-joining formalities.
+└────────────────────────────────┘
+```
+
+---
+
+### Section 7: What the Placement Cell Offers You
+- **Section Heading (H2):** `What the Placement Cell Offers You`
+- **Section Subtitle:** `Year-round support so you walk into every interview prepared and confident.`
+
+1. **Resume & Profile Building:** One-on-one guidance to craft a recruiter-ready resume and optimized LinkedIn profile.
+2. **Mock Interviews & GDs:** Practice rounds with faculty, industry mentors, and alumni panels.
+3. **Aptitude & Coding Prep:** Structured question banks and timed practice sets for quantitative, logical, and coding assessments.
+4. **Industry Connect:** Guest lectures, webinars, and industrial visits with partner organizations.
+5. **Internship Support:** Pre-final-year internships that build critical experience ahead of final placements.
+6. **Career Counselling:** Personalized mentorship matching individual strengths with tailored career trajectories.
+
+---
+
+### Section 8: Why Getting Involved Matters (Student Clubs & Life)
+- **Section Heading (H2):** `Why Getting Involved Matters`
+- **Subheading:** `Clubs shape the skills your resume can't teach you.`
+
+* **Leadership Experience:** Organizing campus events and leading team initiatives builds real-world managerial capability.
+* **Networking:** Connect with seniors, alumni, and peers who become lifelong collaborators.
+* **Well-Rounded Growth:** Balance rigorous academics with creativity, fitness, mindfulness, and self-expression.
+* **Stronger Placements:** Stand out to recruiters who value initiative, teamwork, and proven leadership beyond academics.
+
+---
+
+### Section 9: Closing Call-To-Action (CTA Banner)
+- **Heading (H2):** `Nurturing Holistic Education. Enabling Career Excellence.`
+- **Tagline:** `Your companion for career readiness, professional growth & lifelong success.`
+
+#### Dual-Audience Action Triggers:
+* **For Students:**
+  * `[Button 1]` **Talk to a Career Counsellor**
+  * `[Button 2]` **Download the CHCA Brochure**
+* **For Recruiters & Industry Partners:**
+  * `[Button 1]` **Partner With CHCA**
+  * `[Button 2]` **Schedule a Campus Visit**
+
+---
+
+### Section 10: Footer
+- **Quick Links:** About CHCA · Training Programs · Internships · Placement Process · Industry Partners · Contact Us
+- **Copyright Notice:** `© 2026 S-VYASA University for Advanced Studies. All rights reserved.`
+
+---
+
+## 3. UI/UX Design System Guidelines for Frontend Implementation
+
+### Color Palette Suggestions
+- **Primary / Brand Navy:** `#0F2537` / `#0A192F` (Deep intellectual slate/navy)
+- **Spiritual & Energy Gold Accent:** `#D4AF37` / `#C59B27` (Reflecting ancient wisdom & yogic clarity)
+- **Warm Canvas Background:** `#FAFAF8` / `#F8F9FA`
+- **Secondary Sage / Wellness Accent:** `#2E7D5E` or `#4A7C59` (Subtle grounding tone for holistic wellness)
+- **Text:** `#1E293B` (Headings), `#475569` (Body)
+
+### Component Layout Notes
+- **Philosophy Block:** 4-card grid with subtle golden top borders and icon accents.
+- **Discipline Tabs / Cards:** Interactive switcher or card deck highlighting Engineering, Management, Psychology, and Yogic Sciences.
+- **Process Stepper:** Responsive horizontal line with numbered nodes on desktop; vertical collapsible timeline on mobile.
+- **Dual CTA Banner:** Split-card or segmented tabs separating student inquiries from recruiter partnership forms.

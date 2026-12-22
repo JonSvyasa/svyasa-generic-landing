@@ -1,0 +1,12 @@
+<!-- @dsCard group="Cards" height=300 subtitle="Faculty profile — round photo over cream card" -->
+<div id="root"></div>
+<script>
+(function () {
+  var h = React.createElement;
+  var DS = window.SVYASADesignSystem_80490c;
+  var F = DS.FacultyCard;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h('div', {style: {display: 'grid', gridTemplateColumns: '260px', padding: 16}},
+      h(F, {image: '/_blob/5512233060d78174381f16a2593e936e', name: 'Dr. Faculty Name', title: 'Professor, Division of Yoga & Life Sciences'})));
+})();
+</script>

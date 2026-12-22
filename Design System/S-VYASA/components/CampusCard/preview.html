@@ -1,0 +1,13 @@
+<!-- @dsCard group="Cards" height=240 subtitle="Campus photo card with overlay title + orange pill" -->
+<div id="root"></div>
+<script>
+(function () {
+  var h = React.createElement;
+  var DS = window.SVYASADesignSystem_80490c;
+  var C = DS.CampusCard;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h('div', {style: {display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16, padding: 16}},
+      h(C, {image: '/_blob/b7d165e6b5fd14298f03f7e146d834fe', title: 'Prashanti Campus', height: 200}),
+      h(C, {image: '/_blob/eb827a4991c86c27bde781cac8154aae', title: 'Global City Campus', height: 200})));
+})();
+</script>

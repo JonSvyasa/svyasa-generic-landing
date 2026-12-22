@@ -1,0 +1,376 @@
+{
+  "manifestVersion": 3,
+  "name": "S-VYASA Design System",
+  "namespace": "SVYASADesignSystem_80490c",
+  "files": [
+    "Career & Placement Landing.html",
+    "MBA Pro in AI & Data Analytics Landing.html",
+    "assets/Icons/README.md",
+    "assets/Images/README.md",
+    "assets/Logos/README.md",
+    "components/Button/Button.d.ts",
+    "components/Button/README.md",
+    "components/CampusCard/CampusCard.d.ts",
+    "components/CampusCard/README.md",
+    "components/CtaBand/CtaBand.d.ts",
+    "components/CtaBand/README.md",
+    "components/FacultyCard/FacultyCard.d.ts",
+    "components/FacultyCard/README.md",
+    "components/FeatureBox/FeatureBox.d.ts",
+    "components/FeatureBox/README.md",
+    "components/NewsCard/NewsCard.d.ts",
+    "components/NewsCard/README.md",
+    "components/ProgramTabs/ProgramTabs.d.ts",
+    "components/ProgramTabs/README.md",
+    "components/RibbonButton/README.md",
+    "components/RibbonButton/RibbonButton.d.ts",
+    "components/SectionHeading/README.md",
+    "components/SectionHeading/SectionHeading.d.ts",
+    "components/SiteFooter/README.md",
+    "components/SiteFooter/SiteFooter.d.ts",
+    "components/SiteHeader/README.md",
+    "components/SiteHeader/SiteHeader.d.ts",
+    "components/StatBox/README.md",
+    "components/StatBox/StatBox.d.ts",
+    "components/bundle.css",
+    "components/bundle.js",
+    "components/index.d.ts",
+    "templates/btech-landing/BTech Landing Standalone.html",
+    "templates/btech-landing/BTechLanding.dc.html",
+    "templates/btech-landing/ds-base.js",
+    "templates/btech-landing/standalone-src.html",
+    "templates/btech-landing/support.js",
+    "templates/career-placement/CareerPlacement.dc.html",
+    "templates/career-placement/ds-base.js",
+    "templates/career-placement/standalone-src.html",
+    "templates/career-placement/support.js",
+    "templates/mba-sas-landing/MbaSasLanding.dc.html",
+    "templates/mba-sas-landing/ds-base.js",
+    "templates/mba-sas-landing/image-slot.js",
+    "templates/mba-sas-landing/standalone-src.html",
+    "templates/mba-sas-landing/support.js",
+    "tokens.css",
+    "ui_kits/website/Chrome.jsx",
+    "ui_kits/website/HomeScreen.jsx",
+    "ui_kits/website/OtherScreens.jsx",
+    "ui_kits/website/README.md",
+    "ui_kits/website/index.html",
+    "uploads/btech-landing-content.txt",
+    "uploads/mba-sas-landing-content.txt",
+    "uploads/svyasa_career_placement_webpage_spec.md.txt",
+    "uploads/svyasa_chca_landing_page_spec.md.txt"
+  ],
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18",
+      "global": "React"
+    },
+    {
+      "name": "react-dom",
+      "version": "18",
+      "global": "ReactDOM"
+    }
+  ],
+  "components": [
+    {
+      "name": "Button",
+      "group": "Actions",
+      "summary": "S-VYASA pill CTA button — use for every action; CTAs are ALL-CAPS (\"APPLY NOW\")."
+    },
+    {
+      "name": "CampusCard",
+      "group": "Cards",
+      "summary": "Full-bleed campus photo card with overlay title and orange \"Explore more\" pill."
+    },
+    {
+      "name": "FacultyCard",
+      "group": "Cards",
+      "summary": "Faculty profile card: circular photo overhangs a cream card with hairline orange border."
+    },
+    {
+      "name": "FeatureBox",
+      "group": "Cards",
+      "summary": "Feature box for \"Why S-VYASA\" grids: PNG spot icon + short label on white card with soft orange glow."
+    },
+    {
+      "name": "NewsCard",
+      "group": "Cards",
+      "summary": "News/Events card for the near-black news section: image, then caption with 3px orange left bar and orange date."
+    },
+    {
+      "name": "SectionHeading",
+      "group": "Typography",
+      "summary": "Section heading: small uppercase indigo eyebrow above a large regular-weight statement."
+    },
+    {
+      "name": "StatBox",
+      "group": "Typography",
+      "summary": "Counting stat proof-point (\"120+ Degree Programs\") used in Life @S-VYASA stats row."
+    },
+    {
+      "name": "SiteHeader",
+      "group": "Site",
+      "summary": "Two-tier header for every page: a 12px white utility bar on color-two above a white logo bar with 14px/500 nav links and an orange CONTACT US pill."
+    },
+    {
+      "name": "SiteFooter",
+      "group": "Site",
+      "summary": "Solid color-two footer with an About column (white logo + justified paragraph), link columns, Font Awesome social icons and a legal row."
+    },
+    {
+      "name": "CtaBand",
+      "group": "Site",
+      "summary": "Photo-background band with a 31px white heading and pill CTAs, rounded radius-band, padded band-pad-sm; it sits directly above SiteFooter."
+    },
+    {
+      "name": "RibbonButton",
+      "group": "Actions",
+      "summary": "Tab-shaped 16px/500 button with a white 2px border and shadow-cta: on the hero it hangs from the top edge (ADMISSIONS in indigo, APPLY NOW in orange); the red…"
+    },
+    {
+      "name": "ProgramTabs",
+      "group": "Navigation",
+      "summary": "Program browser: uppercase 14px tabs over a black hairline (the active tab orange with a 2px orange underline) and a wrap of 13px pill links with color-grey bo…"
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Logos",
+      "tile": "l",
+      "order": [
+        "svyasa-logo.svg",
+        "svyasa-logo-white.svg",
+        "svyasa-university-logo.svg",
+        "svyasa-logo-naac.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Logos/svyasa-logo.svg",
+          "id": "b4336d088ed9b3c33b09b20d1cf5e885"
+        },
+        {
+          "path": "assets/Logos/svyasa-logo-white.svg",
+          "id": "00c1e8f33f55e0fb1be76eace4d1253f"
+        },
+        {
+          "path": "assets/Logos/svyasa-university-logo.svg",
+          "id": "ed6e4bb83b7a0735ab3a6b88d1517f49"
+        },
+        {
+          "path": "assets/Logos/svyasa-logo-naac.png",
+          "id": "8f7b220f557785be5c536d7650c11940"
+        }
+      ]
+    },
+    {
+      "name": "Icons",
+      "tile": "s",
+      "order": [
+        "home-why-icon-1.png",
+        "home-why-icon-2.png",
+        "home-why-icon-3.png",
+        "home-why-icon-4.png",
+        "home-why-icon-5.png",
+        "home-why-icon-6.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Icons/home-why-icon-1.png",
+          "id": "a1e5a9a01a544ed8134521455bfc5fe1"
+        },
+        {
+          "path": "assets/Icons/home-why-icon-2.png",
+          "id": "bf8141f8c77856b2e3b22ca2aae0054e"
+        },
+        {
+          "path": "assets/Icons/home-why-icon-3.png",
+          "id": "b88649ba371f3b812caf72b3f34e325b"
+        },
+        {
+          "path": "assets/Icons/home-why-icon-4.png",
+          "id": "f78ec577f917dcd1b6cdcb00f9fca791"
+        },
+        {
+          "path": "assets/Icons/home-why-icon-5.png",
+          "id": "f1a3c2141d774f9dbd9a4d9a413b4428"
+        },
+        {
+          "path": "assets/Icons/home-why-icon-6.png",
+          "id": "4323d591b42465f50cbaf4a7eb352333"
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "order": [
+        "about-1.jpg",
+        "about-2.jpg",
+        "footer-cta-bg.webp",
+        "global-campus.jpg",
+        "home-life.jpg",
+        "main-banner-1.jpg",
+        "main-banner-2.jpg",
+        "prashanthi-campus.jpg",
+        "text-matter-texture.jpg"
+      ],
+      "files": [
+        {
+          "path": "assets/Images/about-1.jpg",
+          "id": "6d527129a7cbbdea9ed221d72b0d8fed"
+        },
+        {
+          "path": "assets/Images/about-2.jpg",
+          "id": "5512233060d78174381f16a2593e936e"
+        },
+        {
+          "path": "assets/Images/footer-cta-bg.webp",
+          "id": "ee283a79a80750e7d3c5e8311051e0ec"
+        },
+        {
+          "path": "assets/Images/global-campus.jpg",
+          "id": "eb827a4991c86c27bde781cac8154aae"
+        },
+        {
+          "path": "assets/Images/home-life.jpg",
+          "id": "66cf2724fd1e958e3c0d2d7e35787a97"
+        },
+        {
+          "path": "assets/Images/main-banner-1.jpg",
+          "id": "9c7d01f9767278cdcfad0df7b1621abe"
+        },
+        {
+          "path": "assets/Images/main-banner-2.jpg",
+          "id": "1d0a9d90e55a5af754c953587ea5dea2"
+        },
+        {
+          "path": "assets/Images/prashanthi-campus.jpg",
+          "id": "b7d165e6b5fd14298f03f7e146d834fe"
+        },
+        {
+          "path": "assets/Images/text-matter-texture.jpg",
+          "id": "0192878890aad8163e0baa7eedb0e4d8"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Icons/home-why-icon-1.png": {
+        "store": "blob",
+        "id": "a1e5a9a01a544ed8134521455bfc5fe1",
+        "bytes": 2691,
+        "type": "image/png"
+      },
+      "assets/Icons/home-why-icon-2.png": {
+        "store": "blob",
+        "id": "bf8141f8c77856b2e3b22ca2aae0054e",
+        "bytes": 3971,
+        "type": "image/png"
+      },
+      "assets/Icons/home-why-icon-3.png": {
+        "store": "blob",
+        "id": "b88649ba371f3b812caf72b3f34e325b",
+        "bytes": 3749,
+        "type": "image/png"
+      },
+      "assets/Icons/home-why-icon-4.png": {
+        "store": "blob",
+        "id": "f78ec577f917dcd1b6cdcb00f9fca791",
+        "bytes": 2925,
+        "type": "image/png"
+      },
+      "assets/Icons/home-why-icon-5.png": {
+        "store": "blob",
+        "id": "f1a3c2141d774f9dbd9a4d9a413b4428",
+        "bytes": 3487,
+        "type": "image/png"
+      },
+      "assets/Icons/home-why-icon-6.png": {
+        "store": "blob",
+        "id": "4323d591b42465f50cbaf4a7eb352333",
+        "bytes": 1676,
+        "type": "image/png"
+      },
+      "assets/Images/about-1.jpg": {
+        "store": "blob",
+        "id": "6d527129a7cbbdea9ed221d72b0d8fed",
+        "bytes": 42091,
+        "type": "image/jpeg"
+      },
+      "assets/Images/about-2.jpg": {
+        "store": "blob",
+        "id": "5512233060d78174381f16a2593e936e",
+        "bytes": 56932,
+        "type": "image/jpeg"
+      },
+      "assets/Images/footer-cta-bg.webp": {
+        "store": "blob",
+        "id": "ee283a79a80750e7d3c5e8311051e0ec",
+        "bytes": 6976,
+        "type": "image/webp"
+      },
+      "assets/Images/global-campus.jpg": {
+        "store": "blob",
+        "id": "eb827a4991c86c27bde781cac8154aae",
+        "bytes": 266475,
+        "type": "image/jpeg"
+      },
+      "assets/Images/home-life.jpg": {
+        "store": "blob",
+        "id": "66cf2724fd1e958e3c0d2d7e35787a97",
+        "bytes": 154952,
+        "type": "image/jpeg"
+      },
+      "assets/Images/main-banner-1.jpg": {
+        "store": "blob",
+        "id": "9c7d01f9767278cdcfad0df7b1621abe",
+        "bytes": 457445,
+        "type": "image/jpeg"
+      },
+      "assets/Images/main-banner-2.jpg": {
+        "store": "blob",
+        "id": "1d0a9d90e55a5af754c953587ea5dea2",
+        "bytes": 724156,
+        "type": "image/jpeg"
+      },
+      "assets/Images/prashanthi-campus.jpg": {
+        "store": "blob",
+        "id": "b7d165e6b5fd14298f03f7e146d834fe",
+        "bytes": 142782,
+        "type": "image/jpeg"
+      },
+      "assets/Images/text-matter-texture.jpg": {
+        "store": "blob",
+        "id": "0192878890aad8163e0baa7eedb0e4d8",
+        "bytes": 10320273,
+        "type": "image/jpeg"
+      },
+      "assets/Logos/svyasa-logo-naac.png": {
+        "store": "blob",
+        "id": "8f7b220f557785be5c536d7650c11940",
+        "bytes": 30118,
+        "type": "image/png"
+      },
+      "assets/Logos/svyasa-logo-white.svg": {
+        "store": "blob",
+        "id": "00c1e8f33f55e0fb1be76eace4d1253f",
+        "bytes": 84248,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/svyasa-logo.svg": {
+        "store": "blob",
+        "id": "b4336d088ed9b3c33b09b20d1cf5e885",
+        "bytes": 84691,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/svyasa-university-logo.svg": {
+        "store": "blob",
+        "id": "ed6e4bb83b7a0735ab3a6b88d1517f49",
+        "bytes": 355,
+        "type": "image/svg+xml"
+      }
+    },
+    "blobBytesUsed": 12389993
+  }
+}
